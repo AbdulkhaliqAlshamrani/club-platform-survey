@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case of Missing Events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;500;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful detective story told with real survey numbers
+   IDEA a police case file on a crime-scene evidence board: tape, mugshots, evidence tags, a verdict stamp
+   PICTURE 396 tiny crossed-out calendar pages, one per missed event, coloured by who missed it
+   COLOUR white paper by day / #121110 night, crime-tape yellow fields, stamp red, the platform's own orange for the solution
+   TYPE Anton for headlines like a tabloid front page, IBM Plex Sans for text, Special Elite only for typed case notes
+   LAYOUT title across the top, the 396 grid full width beneath; chapters as full-width bands; phone stacks title, grid, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#141414,#f1ede6);--soft:light-dark(#5d5a55,#a9a39a);--line:light-dark(#e4e1dc,#2e2a26);--card:light-dark(#f6f4f0,#1c1a18);--tape:#ffd21f;--tapeink:#141414;--red:light-dark(#c8102e,#ff5a6e);--brand:#E66A23;--g0:light-dark(#9a958d,#7d776f);--g1:light-dark(#257de0,#338ced);--g2:light-dark(#00a383,#00b894);--g3:#E66A23}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,8vw,96px)}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+h3{font-size:22px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.typed{font-family:"Special Elite","Courier New",monospace;font-size:15px}
+.soft{color:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:var(--tape);color:var(--tapeink);border-bottom:3px solid var(--tapeink)}
+nav .wrap{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px;padding:6px 2px}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+.tape{background:repeating-linear-gradient(-45deg,var(--tape) 0 26px,var(--tapeink) 26px 34px);height:16px}
+.hero{padding-bottom:28px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:24px}
+.lede{font-size:18px}
+.stamp{display:inline-block;border:3px solid var(--red);color:var(--red);font-family:Anton,Impact,sans-serif;font-size:20px;padding:4px 12px;transform:rotate(-4deg);margin-bottom:14px}
+.grid396{position:relative;height:clamp(220px,30vw,330px)}
+.grid396 svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:15px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;vertical-align:-1px;background:var(--c)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:2px;background:var(--line);border:2px solid var(--line);margin:28px 0}
+.fig1{background:var(--bg);padding:18px 20px}
+.fig1 strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:1;white-space:nowrap}
+.fig1 span{color:var(--soft)}
+.chapter{border-top:2px solid var(--ink)}
+.chap-no{font-family:"Special Elite",monospace;color:var(--red);font-size:17px;display:block;margin-bottom:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;margin-top:26px}
+.panel{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:4px}
+.panel h3{margin-bottom:14px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(7em,13em) minmax(0,1fr) 3.6em;gap:12px;align-items:center;font-size:15px}
+.row .track{height:22px;background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:0 4px 4px 0}
+.row .bar{height:100%;background:var(--c,var(--ink));border-radius:0 4px 4px 0;transition:width .6s ease}
+.row .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.suspects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.mug{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.board{position:relative;height:170px;border:1px solid var(--line);background:repeating-linear-gradient(to top,transparent 0 33px,color-mix(in srgb,var(--ink) 18%,transparent) 33px 34px);overflow:hidden}
+.board .lvl{position:absolute;left:0;right:0;bottom:0;height:0;background:color-mix(in srgb,var(--red) 22%,transparent);border-top:3px solid var(--red);transition:height .8s ease}
+.board .scale{position:absolute;right:6px;top:4px;bottom:0;display:flex;flex-direction:column-reverse;justify-content:space-between;font-size:13px;color:var(--soft);padding-bottom:2px}
+.board .score{position:absolute;left:10px;top:6px;font-family:Anton,Impact,sans-serif;font-size:40px;opacity:0;transition:opacity .4s}
+.board svg{position:absolute;right:26px;bottom:0;width:92px;height:118px}
+.revealed .board .score{opacity:1}
+.mug h3{font-size:26px}
+.mug p{font-size:14px;margin:0}
+button{font:inherit;cursor:pointer}
+.accuse{min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;border-radius:3px}
+.accuse:hover,.accuse:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+.accused .accuse{background:var(--red);border-color:var(--red);color:#fff}
+.verdict-note{margin-top:18px;min-height:3.2em;font-size:17px}
+.twist{margin-top:18px;border-left:6px solid var(--tape);padding:10px 16px;background:var(--card)}
+.tags{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:14px;margin-top:20px}
+.tag{position:relative;background:var(--tape);color:var(--tapeink);padding:16px 16px 14px 38px;border-radius:4px 14px 14px 4px;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%)}
+.tag::before{content:"";position:absolute;left:18px;top:50%;width:9px;height:9px;margin-top:-4px;border-radius:50%;background:var(--bg)}
+.tag b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;display:block;line-height:1}
+.tag span{font-size:15px}
+.multi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-items:end;height:170px;border-bottom:2px solid var(--ink)}
+.cols div{background:var(--c);border-radius:4px 4px 0 0;position:relative}
+.cols div i{position:absolute;bottom:100%;left:0;right:0;text-align:center;font-style:normal;font-weight:700;font-size:14px;padding-bottom:3px}
+.xl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center;font-size:13px;color:var(--soft);margin-top:6px}
+.verdict{background:var(--ink);color:var(--bg)}
+.verdict .soft{color:color-mix(in srgb,var(--bg) 65%,var(--ink))}
+.verdict .stamp{color:var(--tape);border-color:var(--tape);font-size:clamp(26px,4vw,40px)}
+.verdict .panel{background:color-mix(in srgb,var(--bg) 8%,var(--ink));border-color:color-mix(in srgb,var(--bg) 18%,var(--ink))}
+.verdict .row .track{background:color-mix(in srgb,var(--bg) 12%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.chip{min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid currentColor;background:transparent;color:inherit;font-weight:500}
+.chip[aria-pressed=true]{background:var(--tape);border-color:var(--tape);color:var(--tapeink)}
+.chip:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.big{font-family:Anton,Impact,sans-serif;font-size:clamp(56px,8vw,96px);line-height:1;color:var(--tape)}
+.nps{display:flex;height:34px;border-radius:4px;overflow:hidden;margin:10px 0 6px}
+.nps div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;transition:width .6s ease;white-space:nowrap;overflow:hidden}
+.npsleg{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.closed{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;margin-top:24px;align-items:start}
+.links{display:grid;gap:12px}
+.links div{border:1px solid var(--line);border-radius:4px;padding:14px 16px;background:var(--card)}
+.links b{display:block}
+label{font-weight:500;display:block;margin-bottom:6px}
+input[type=url]{width:100%;font:16px "IBM Plex Sans",sans-serif;padding:11px 12px;border:2px solid var(--ink);border-radius:3px;background:var(--bg);color:var(--ink)}
+input:focus-visible{outline:3px solid var(--brand);outline-offset:1px}
+.evtag{background:var(--tape);color:var(--tapeink);border-radius:6px;padding:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-top:14px}
+#qr{background:#fff;padding:8px;width:156px;height:156px;display:grid;place-items:center;border-radius:3px}
+#qr img,#qr canvas{display:block;width:140px!important;height:140px!important}
+.btn{min-height:44px;padding:10px 18px;border-radius:3px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700;margin-top:12px}
+.btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+footer{border-top:2px solid var(--ink);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:900px){.suspects{grid-template-columns:repeat(2,minmax(0,1fr))}.multi{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero .top,.two,.closed{grid-template-columns:minmax(0,1fr)}nav a{font-size:14px}}
+@media(max-width:480px){.board .score{font-size:28px}.board svg{width:64px;height:84px;right:22px}.suspects{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.mug h3{font-size:21px}.row{grid-template-columns:minmax(0,1fr) 3.4em}.row .lab{grid-column:1/-1}.board{height:140px}.evtag{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.cal{animation:drop .4s ease both}
+</style>
+</head>
+<body>
+<nav aria-label="Chapters"><div class="wrap">
+  <b>Case file 318-3</b>
+  <a href="#crime">The crime</a><a href="#suspects">Suspects</a><a href="#witnesses">Witnesses</a><a href="#evidence">Evidence</a><a href="#verdict">Verdict</a><a href="#closed">Case closed</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div class="top">
+    <div>
+      <span class="stamp">Open investigation</span>
+      <h1>The case of the 396 missing events</h1>
+    </div>
+    <div>
+      <p class="lede">Last semester, 424 people at Al Yamamah University missed <b>396 club events</b> because they heard about them too late. Every square below is one of those events. We opened a file to find out who is responsible.</p>
+      <p class="typed soft">Filed by the MIS 318 group · Case 3 · 424 survey statements</p>
+    </div>
+  </div>
+  <div class="grid396" id="g396" role="img" aria-label="396 crossed-out calendar pages, coloured by the group that missed them"></div>
+  <div class="legend" id="legend"></div>
+</div></header>
+<div class="tape" aria-hidden="true"></div>
+
+<section class="band chapter" id="crime"><div class="wrap">
+  <span class="chap-no">Chapter 1 · The crime</span>
+  <h2>Time and events are going missing every week</h2>
+  <div class="figs">
+    <div class="fig1"><strong id="fHours"></strong><span>hours a week spent hunting for club news, all respondents together</span></div>
+    <div class="fig1"><strong id="fMins"></strong><span>minutes a week for the average person</span></div>
+    <div class="fig1"><strong id="fApprove"></strong><span>days for a leader to get one event approved</span></div>
+  </div>
+  <div class="two">
+    <div class="panel"><h3>The more clubs you join, the more time you lose</h3><p class="soft">Minutes a week looking for club information</p><div class="rows" id="minRows"></div></div>
+    <div class="panel"><h3>And the more events you miss</h3><p class="soft">Events missed last semester, average per person</p><div class="rows" id="missRows"></div></div>
+  </div>
+</div></section>
+
+<section class="band chapter" id="suspects"><div class="wrap">
+  <span class="chap-no">Chapter 2 · The suspects</span>
+  <h2>Four tools were at the scene. Which one do people trust least?</h2>
+  <p>Satisfaction was rated from 0 to 5. Make your accusation, then see how each suspect measures up.</p>
+  <div class="suspects" id="mugs"></div>
+  <p class="verdict-note" id="accuseNote" aria-live="polite">No accusation yet.</p>
+  <div class="twist" id="twist" hidden></div>
+  <div class="two">
+    <div class="panel"><h3>The informant: where people hear first</h3><div class="rows" id="hearRows"></div></div>
+    <div class="panel"><h3>What the tip-offs tell us</h3>
+      <p>The tool people like most, WhatsApp, is not an official university channel, yet it is the first source for <b id="waShare"></b> of people.</p>
+      <p>The official channels, LMS and Educate, are the first source for only <b id="offShare"></b> of people.</p>
+      <p class="typed soft">Note: the source of the news is not the cause. The trouble is that it comes from six places at once.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band chapter" id="witnesses"><div class="wrap">
+  <span class="chap-no">Chapter 3 · The witnesses</span>
+  <h2>424 witnesses describe the same problem</h2>
+  <p>Each tag shows the average rating from 1 (not a problem) to 5 (a big problem).</p>
+  <div class="tags" id="painTags"></div>
+  <div class="two">
+    <div class="panel"><h3>What the witnesses asked for</h3><p class="soft">Importance of each feature, 1 to 5</p><div class="rows" id="featRows"></div></div>
+    <div class="panel"><h3>Hidden evidence: the approval wait</h3>
+      <p>Online approval looks like the least wanted feature overall. But most witnesses never approve events.</p>
+      <div class="rows" id="apprRows"></div>
+      <p style="margin-top:14px">The people who sign off on events rate it far higher, and they currently wait about <b id="apDays"></b> days for each approval.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band chapter" id="evidence"><div class="wrap">
+  <span class="chap-no">Chapter 4 · The evidence board</span>
+  <h2>The motive: the more club news you get, the more you want one place for it</h2>
+  <p>We grouped the witnesses by how many clubs they belong to. Each step up adds more messages, more searching and more willingness to switch.</p>
+  <div class="multi" id="multi"></div>
+</div></section>
+
+<section class="band verdict" id="verdict"><div class="wrap">
+  <span class="chap-no" style="color:var(--tape)">Chapter 5 · The verdict</span>
+  <span class="stamp">Guilty: scattered information</span>
+  <h2>No single tool is to blame. The problem is having six of them.</h2>
+  <p class="soft" style="margin-top:12px">Our sentence is one club platform, <b style="color:var(--tape)">ccc.alyamamah</b>, built in the order the witnesses asked for: one calendar, one place for notifications, one-click registration, then records, QR check-in and online approval.</p>
+  <div class="two">
+    <div>
+      <h3 style="margin-bottom:6px">Who would sign up? Pick a group</h3>
+      <div class="chips" id="chips" role="group" aria-label="Group"></div>
+      <div class="big" id="willBig"></div>
+      <p class="soft">would use the platform (rated 4 or 5 out of 5)</p>
+      <div class="nps" id="npsBar"></div>
+      <div class="npsleg legend" style="margin-top:4px"><span style="--c:#e0384f">Detractors 0–6</span><span style="--c:#7d776f">Passives 7–8</span><span style="--c:var(--tape)">Promoters 9–10</span></div>
+    </div>
+    <div class="panel"><h3>Every group side by side</h3><p class="soft">% who would use the platform</p><div class="rows" id="willRows"></div>
+      <p style="margin-top:14px" id="verdictLine"></p></div>
+  </div>
+</div></section>
+
+<section class="band chapter" id="closed"><div class="wrap">
+  <span class="chap-no">Case closed</span>
+  <h2>Inspect the evidence yourself</h2>
+  <div class="closed">
+    <div class="links">
+      <div><b>The live dashboard (Streamlit)</b><span class="soft">Filter by group, college, year and gender and every chart updates.</span></div>
+      <div><b>The notebook</b><span class="soft">Part 1 cleaning, Part 2 processing, Part 3 explaining. It runs from top to bottom.</span></div>
+      <div><b>The data</b><span class="soft">Raw file (438 rows), the cleaned file (424 rows) and the processed file with new columns.</span></div>
+    </div>
+    <div>
+      <label for="url">Make an evidence tag with a QR code</label>
+      <input type="url" id="url" value="https://ccc-alyamamah-survey.streamlit.app">
+      <p class="soft" style="font-size:14px;margin-top:6px">This is an example link. Paste your own Streamlit link and the QR code updates.</p>
+      <div class="evtag">
+        <div id="qr" aria-label="QR code"></div>
+        <div><span class="typed">Exhibit A</span><h3 style="font-size:28px">Scan to open the case</h3><p style="margin:6px 0 0;overflow-wrap:anywhere;font-size:14px" id="urlEcho"></p></div>
+      </div>
+      <button class="btn" id="copyBtn" type="button">Copy the case summary</button> <span id="copyMsg" class="soft" aria-live="polite"></span>
+    </div>
+  </div>
+</div></section>
+<div class="tape" aria-hidden="true"></div>
+<footer class="band"><div class="wrap">
+  <span>MIS 318 Portfolio Project · Case 3 · Al Yamamah University</span>
+  <span class="soft">Survey data built for MIS 318: 424 responses after cleaning</span>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const D={"groups":{"Non-member students":121,"Club members":186,"Staff & advisors":47,"Club leaders":70},"missed":{"Non-member students":64,"Club members":176,"Staff & advisors":41,"Club leaders":115},
+"byClubs":[{"k":"0 clubs","m":16.29,"x":0.53,"l":2.28,"info":2.73},{"k":"1 club","m":32.82,"x":0.94,"l":3.1,"info":9.21},{"k":"2 clubs","m":43.71,"x":1.17,"l":3.62,"info":13.21},{"k":"3+ clubs","m":57.57,"x":1.41,"l":3.89,"info":19.14}],
+"sat":{"LMS":1.97,"WhatsApp":3.04,"Educate":1.83,"Outlook":2.35},"leaderSat":{"LMS":2.06,"WhatsApp":2.26,"Educate":1.97,"Outlook":1.44},
+"pain":[["Club information is scattered across too many places",3.16],["I have no clear record of the activities I joined",3.09],["It is hard to know which clubs exist and what they do",3.07],["Registering for events is slow or confusing",3.05],["I often miss important announcements",2.38]],
+"feat":[["One calendar for all events",4.17],["All notifications in one place",3.89],["One-click registration",3.66],["Exportable record / certificate",3.61],["QR check-in",3.26],["Online approval workflow",2.81]],
+"will":{"Non-member students":5.0,"Club members":31.2,"Staff & advisors":36.2,"Club leaders":85.7},
+"nps":{"Club leaders":[17.1,37.1,45.7],"Club members":[65.1,28.5,6.5],"Non-member students":[86.8,10.7,2.5],"Staff & advisors":[59.6,29.8,10.6]},
+"hear":[["WhatsApp",163],["Outlook email",90],["Instagram / X",69],["Friends",54],["LMS",29],["Educate",14]],
+"n":424,"hours":237.5,"mins":33.6,"approval":10.5,"appr":[["Leaders & advisors",3.92],["Everyone else",2.39]],"total":396};
+const G=Object.keys(D.groups),GC=["var(--g0)","var(--g1)","var(--g2)","var(--g3)"];
+const $=id=>document.getElementById(id);
+const rows=(el,items,max,color,fmt)=>{$(el).innerHTML=items.map(([k,v],i)=>`<div class="row"><span class="lab">${k}</span><div class="track"><div class="bar" style="width:${v/max*100}%;--c:${Array.isArray(color)?color[i]:color}"></div></div><span class="v">${fmt?fmt(v):v}</span></div>`).join('')};
+
+/* hero: 396 calendar pages */
+$('legend').innerHTML=G.map((g,i)=>`<span style="--c:${GC[i]}">${g}: <b>${D.missed[g]}</b> missed</span>`).join('');
+const cells=[];G.forEach((g,i)=>{for(let k=0;k<D.missed[g];k++)cells.push(i)});
+const box=$('g396');
+const draw396=()=>{const W=box.clientWidth,H=box.clientHeight;if(!W||!H)return;let best=null;
+  for(let c=10;c<=80;c++){const r=Math.ceil(cells.length/c),s=Math.min(W/c,H/r);if(!best||s>best.s)best={c,r,s}}
+  const {c,s}=best,gap=Math.max(1.5,s*.14),w=s-gap,ox=(W-c*s)/2;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${cells.map((g,i)=>{const x=ox+(i%c)*s,y=Math.floor(i/c)*s;
+    return `<g class="cal" style="animation-delay:${Math.min(i*3,1200)}ms"><rect x="${x}" y="${y}" width="${w}" height="${w}" rx="${w*.12}" fill="${GC[g]}"/><rect x="${x}" y="${y}" width="${w}" height="${w*.26}" rx="${w*.12}" fill="#000" opacity=".25"/><path d="M${x+w*.28} ${y+w*.42}L${x+w*.72} ${y+w*.86}M${x+w*.72} ${y+w*.42}L${x+w*.28} ${y+w*.86}" stroke="#fff" stroke-width="${Math.max(1,w*.1)}" stroke-linecap="round"/></g>`}).join('')}</svg>`};
+const ro396=new ResizeObserver(draw396);ro396.observe(box);
+
+/* chapter 1 */
+$('fHours').textContent=Math.round(D.hours);$('fMins').textContent=Math.round(D.mins);$('fApprove').textContent=D.approval;
+rows('minRows',D.byClubs.map(b=>[b.k,b.m]),60,'var(--g1)',v=>Math.round(v)+' min');
+rows('missRows',D.byClubs.map(b=>[b.k,b.x]),1.5,'var(--red)',v=>v.toFixed(1));
+
+/* chapter 2: suspects */
+const crimes={LMS:"Holds your courses. Rarely holds club news.",WhatsApp:"Fast and loud. Spread over dozens of groups.",Educate:"The official portal. Hardly anyone checks it.",Outlook:"Sends the emails. They get buried in the inbox."};
+const face=`<svg viewBox="0 0 110 130" aria-hidden="true"><circle cx="55" cy="40" r="26" fill="var(--soft)" opacity=".55"/><path d="M8 130c4-38 24-56 47-56s43 18 47 56z" fill="var(--soft)" opacity=".55"/></svg>`;
+$('mugs').innerHTML=Object.keys(D.sat).map(t=>`<div class="mug" data-t="${t}"><div class="board">${face}<div class="lvl"></div><div class="scale"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><div class="score">${D.sat[t].toFixed(2)}</div></div><h3>${t}</h3><p class="soft">${crimes[t]}</p><button class="accuse" type="button">Accuse ${t}</button></div>`).join('');
+const worst=Object.entries(D.sat).sort((a,b)=>a[1]-b[1])[0][0];
+document.querySelectorAll('.mug .accuse').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.closest('.mug').dataset.t;
+  document.querySelectorAll('.mug').forEach(m=>{m.classList.add('revealed');m.classList.toggle('accused',m.dataset.t===t);m.querySelector('.lvl').style.height=(D.sat[m.dataset.t]/5*100)+'%'});
+  $('accuseNote').innerHTML=t===worst?`<b>Correct.</b> Educate is the least trusted tool, at ${D.sat.Educate} out of 5. WhatsApp is the only one above the mid-point.`:`<b>Not quite.</b> ${t} scores ${D.sat[t]}. The least trusted is <b>${worst}</b>, at ${D.sat[worst]} out of 5.`;
+  const tw=$('twist');tw.hidden=false;tw.innerHTML=`<b>Plot twist:</b> ask only the club leaders and the guilty one changes. They rate <b>Outlook lowest (${D.leaderSat.Outlook})</b>, because they are the ones buried in club emails, about 14 a week.`;
+}));
+const hearTot=D.hear.reduce((s,h)=>s+h[1],0);
+rows('hearRows',D.hear,170,'var(--g1)');
+$('waShare').textContent=Math.round(163/hearTot*100)+'%';$('offShare').textContent=Math.round(43/hearTot*100)+'%';
+
+/* chapter 3 */
+$('painTags').innerHTML=D.pain.map(([k,v])=>`<div class="tag"><b>${v.toFixed(2)}</b><span>${k}</span></div>`).join('');
+rows('featRows',D.feat,5,'var(--brand)',v=>v.toFixed(2));
+rows('apprRows',D.appr,5,['var(--brand)','var(--g0)'],v=>v.toFixed(2));
+$('apDays').textContent=D.approval;
+
+/* chapter 4: small multiples */
+const mm=[["Club emails + WhatsApp groups","info",20,v=>v.toFixed(0)],["Minutes a week searching","m",60,v=>v.toFixed(0)],["Likely to use the platform (1–5)","l",5,v=>v.toFixed(1)]];
+$('multi').innerHTML=mm.map(([t,k,max,f])=>`<div class="panel"><h3>${t}</h3><div class="cols" style="margin-top:28px">${D.byClubs.map((b,i)=>`<div style="height:${b[k]/max*100}%;--c:${i===3?'var(--brand)':'color-mix(in srgb,var(--brand) '+(30+i*18)+'%,var(--card))'}"><i>${f(b[k])}</i></div>`).join('')}</div><div class="xl">${D.byClubs.map(b=>`<span>${b.k}</span>`).join('')}</div></div>`).join('');
+
+/* chapter 5 */
+const order=["Club leaders","Staff & advisors","Club members","Non-member students"];
+rows('willRows',order.map(g=>[g,D.will[g]]),100,'var(--tape)',v=>Math.round(v)+'%');
+const pick=g=>{document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.g===g));
+  $('willBig').textContent=Math.round(D.will[g])+'%';
+  const [d,p,pr]=D.nps[g];
+  $('npsBar').innerHTML=[[d,'#e0384f'],[p,'#7d776f'],[pr,'var(--tape)']].map(([v,c],i)=>`<div style="width:${v}%;background:${c};${i===2?'color:#141414':''}">${v>=9?Math.round(v)+'%':''}</div>`).join('');
+  const score=Math.round(pr-d);
+  $('verdictLine').innerHTML=`<b>${g}</b>: net promoter score <b>${score>0?'+':''}${score}</b>. ${g==='Club leaders'?'Launch with them. They carry the heaviest load and are already promoters.':g==='Non-member students'?'Not convinced yet. Reach them later through an easy-to-browse calendar.':'Lukewarm today. A strong calendar and one notification centre are what will win them over.'}`;
+  try{localStorage.setItem('case318-group',g)}catch(e){}};
+$('chips').innerHTML=order.map(g=>`<button class="chip" type="button" data-g="${g}" aria-pressed="false">${g}</button>`).join('');
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>pick(c.dataset.g)));
+let start='Club leaders';try{const s=localStorage.getItem('case318-group');if(order.includes(s))start=s}catch(e){}
+pick(start);
+
+/* case closed: QR + copy */
+const qrBox=$('qr'),url=$('url');
+const makeQR=()=>{const v=url.value.trim();$('urlEcho').textContent=v||'Paste a link above';qrBox.innerHTML='';
+  if(v&&window.QRCode){new QRCode(qrBox,{text:v,width:140,height:140,colorDark:'#141414',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M})}
+  else qrBox.textContent=v?'QR not available':'No link yet'};
+url.addEventListener('input',makeQR);makeQR();
+const summary=`The case of the 396 missing events (MIS 318, Case 3)\n- 424 survey responses; 396 club events missed because people heard too late\n- About ${Math.round(D.mins)} minutes a week spent looking for club information\n- Least trusted tool: Educate (${D.sat.Educate}/5); only WhatsApp is above the mid-point\n- Biggest problem: information scattered across too many places (3.16/5)\n- Most wanted feature: one calendar for all events (4.17/5)\n- ${Math.round(D.will['Club leaders'])}% of club leaders would use one platform\nVerdict: one club platform, launched with club leaders first.`;
+$('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(summary);$('copyMsg').textContent='Copied.'}catch(e){$('copyMsg').textContent='Copy was blocked here. Select the text on the page instead.'}});
+}
+</script>
+</body>
+</html>

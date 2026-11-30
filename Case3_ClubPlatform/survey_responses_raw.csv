@@ -1,0 +1,439 @@
+Timestamp,What is your role?,Which college are you in?,What is your current year of study?,Gender,How many university clubs are you a member of?,How many club events did you attend last semester?,Where do you usually hear about club events first?,About how many club-related emails do you receive per week?,How many club WhatsApp groups are you in?,About how many minutes per week do you spend looking for club or event information?,How many club events did you miss last semester because you found out too late?,Club leaders and advisors only: how many days does it usually take to get an event approved?,Satisfaction with current tools [LMS],Satisfaction with current tools [WhatsApp],Satisfaction with current tools [Educate],Satisfaction with current tools [Outlook],Pain points [Club information is scattered across too many places],Pain points [I often miss important announcements],Pain points [It is hard to know which clubs exist and what they do],Pain points [Registering for events is slow or confusing],Pain points [I have no clear record of the activities I joined],Feature importance [One calendar for all club events],Feature importance [One-click event registration],Feature importance [QR code check-in at events],Feature importance [Exportable participation record or certificate],Feature importance [All notifications in one place],Feature importance [Online event approval workflow],"How likely are you to use one club platform instead of LMS, WhatsApp, Educate and Outlook?",How likely are you to recommend this platform to a friend?,"If the platform existed, how often would you use it?"
+11/09/2026 12:08:01,Student (not in a club),business,4th,أنثى,0,0,Outlook email,3,0,35,1,,1,3,3,3,3,2,4,1,2,4,5,3,3,4,2,3,5,Weekly
+11/06/2026 17:58:49,Student (not in a club),Business Administration,3rd,male,0,0,WhatsApp,2,0,0,1,,1,3,1,4,2,2,5,3,3,4,2,2,2,2,2,2,3,Rarely
+11/12/2026 15:12:07,Club leader,Engineering & Architecture,5th or above,Male,1,5,Friends (word of mouth),11,5,58,3,6.0,3,2,3,1,5,4,1,3,3,4,3,4,3,5,5,4,9,Weekly
+11/05/2026 01:02:34,Student (not in a club),Business Administration,2nd,MALE,0,0eve,Outlook email,1,1,38,0,,2,4,3,3,3,2,2,3,3,5,4,3,4,3,2,2,2,Monthly
+11/05/2026 14:09:49,Student (not in a club),Engineering & Architecture,1st,Female,0,0,WhatsApp,5,0,0,2,,2,4,2,2,1,3,4,4,3,3,4,4,2,3,3,2,4,Weekly
+11/09/2026 12:40:35,Club member,Business Administration,5th or above,Female,1,0-2,Friends (word of mouth),6,2,28 to 30,5,,1,3,2,3,3,4,2,4,4,4,4,4,3,5,3,4,6,Weekly
+14/11/2026 21:21:32,Club member,Law,4th,M,2,9,WhatsApp,7,5,1 hour,1,,3,2,1,2,4,4,4,3,4,3,5,3,3,4,2,4,7,Daily
+11/13/2026 00:19:04,Staff,Law,Not a student,M,1,3,Instagram / X,6,0,23,0,,2,5,1,2,1,2,2,3,3,4,4,4,3,4,2,3,7,Monthly
+11/02/2026 06:48:01,Club leader,Business Administration,4th,Male,1,3,Outlook email,13,2,44,0,4.0,2,4,3,1,4,3,3,4,3,5,4,3,3,5,5,4,8,Weekly
+11/11/2026 09:07:59,Student (not in a club),Law,1st,Female,0,1,WhatsApp,1,0,0,0,,3,5,2,3,1,1,3,4,3,5,4,2,3,4,2,2,5,Monthly
+11/19/2026 04:32:54,Club leader,Engineering & Architecture,4th,M,3 or more,11,Friends (word of mouth),18.0,7,77min,2,20 days,2,1,3,1,2,2,3,5,2,4,3,4,3,4,4,5,10,Daily
+11/19/2026 06:37:23,Club leader,Business Administration,5th or above,M,1,three,WhatsApp,8,7,46,2,12.0,1,1,1,0,4,3,2,1,2,5,3,4,5,3,4,5,9,Daily
+11/17/2026 23:15:41,Club leader,Business Administration,4th,Male ,2,9,Outlook email,19,6,75,0,7 ,1,2,3,1,5,4,2,3,5,3,4,3,4,5,5,5,10,Daily
+11/18/2026 23:29:56,Club member,Business Administration,4th,Female,1,~4,Outlook email,8,1,2 hours,zero,,1,2,2,3,3,1,3,2,1,4,4,4,3,5,3,2,5,Monthly
+11/01/2026 13:44:09,Student (not in a club),Law college,5th or above,M,0,0,Friends (word of mouth),1,1,11,0,,2,4,2,3,3,1,4,5,3,4,4,4,4,4,2,2,4,Weekly
+11/11/2026 03:27:00,Student (not in a club),Engineering & Architecture,3rd,Male,0,1,WhatsApp,4,2,16,1,,0,3,1,4,4,3,3,4,3,4,3,2,4,3,3,4,9,Daily
+11/14/2026 02:06:12,Club member,Engineering & Architecture,2nd,Male,1,3,LMS,7,1,35,0,,1,3,1,3,2,2,3,3,3,5,3,5,3,4,2,3,5,Weekly
+11/01/2026 11:54:10,Club leader,Business Adminstration,3rd,Male,2,7,Friends (word of mouth),11,2 groups,30min,2,8.0,3,2,3,1,4,2,2,4,4,5,4,3,5,5,5,3,7,Weekly
+11/04/2026 18:10:37,Club leader,Engineering & Architecture,3rd,Male,2,4,,11,4,42,1,17day,1,2,4,3,5,3,4,4,3,5,3,3,2,4,5,4,10,Daily
+11/07/2026 12:47:30,Club member,Law,4th,Female,1,1,Friends (word of mouth),7,3,24,1,,1,4,3,2,4,2,3,3,2,4,4,,5,5,2,3,6,Weekly
+11/10/2026 04:49:42,Faculty advisor,Business Administration,Not a student,FEMALE,2,11,Outlook email,10,5 groups,45,1,n/a,2,2,2,3,4,3,4,3,3,5,4,3,3,4,5,4,8,Daily
+11/05/2026 16:00:54,Club member,Law,3rd,f,2,5,,8,2,14,3,,2,3,1,0,3,4,3,2,3,3,3,2,4,5,3,3,6,Weekly
+11/06/2026 15:16:05,Club member,Engineering & Architecture,4th,,3 or more,5eve,Outlook email,9,Six,48,2,,1,3,2,2,3,2,3,5,5,5,5,4,4,2,2,5,9,Daily
+11/03/2026 23:11:50,Student (not in a club),Engineering & Architecture,5th or above,Male,0,0-2,WhatsApp,0,0,0,0,,2,3,2,3,2,1,4,1,3,5,4,4,3,4,2,1,3,Rarely
+11/15/2026 06:02:25,Student (not in a club),business,4th,MALE,0,,Outlook email,1,0,20,0,,1,4,2,3,2,1,4,4,2,3,4,3,5,5,1,3,6,Monthly
+11/17/2026 13:31:12,Club leader,Business Administration,5th or above,Male,3 or more,12,LMS,21,6,84,1,11,1,2,2,0,5,2,4,2,4,4,3,4,3,5,5,5,10,Daily
+11/18/2026 09:55:01,Student (not in a club),eng & arch,4th,male,0,1,WhatsApp,2,0,0,0,,4,4,2,4,3,2,3,4,4,5,4,3,3,5,2,2,4,Monthly
+11/09/2026 01:34:02,Club member,Business Administration,3rd,Male,1,~5,Friends (word of mouth),4,2,19,0,,1,4,0,2,3,1,2,3,3,5,3,4,4,3,3,2,5,Monthly
+11/13/2026 19:55:55,Club member,Business Administration,4th,Male,1,3,WhatsApp,1+,4,20,0,,2,4,2,2,4,3,4,4,3,5,3,2,4,2,3,3,6,Weekly
+11/18/2026 23:18:17,Student (not in a club),Business Administration,2nd,Male,0,1 events,Educate,3,0,approx 12,0,,2,4,2,3,2,3,4,4,3,4,3,3,4,3,3,2,4,Monthly
+11/07/2026 15:15:23,Staff,Business Administration,Not a student,أنثى,1,3,WhatsApp,4,1,,1eve,,2,3,1,3,1,4,3,5,3,4,4,4,4,3,3,3,4,Monthly
+11/09/2026 09:50:10,Club member,Business Administration,5th or above,male,1,4,Instagram / X,5,2,27,0,N/A,0,3,1,3,4,2,3,2,3,3,3,3,4,3,2,2,6,Rarely
+11/11/2026 23:12:11,Staff,Business Administration,Not a student,FEMALE,2,5,Friends (word of mouth),5,5,45,0 ,,3,3,1,3,3,2,1,1,1,2,4,3,3,2,2,2,4,Rarely
+11/12/2026 23:17:11,Student (not in a club),Business Administration,3rd,Male,0,0,Instagram / X,1,0,nine,1,,2,4,1,4,2,2,4,3,2,4,3,3,3,4,2,2,2,Monthly
+11/07/2026 00:22:58,Student (not in a club),Business Administration,3rd,F,0,1,WhatsApp,4,1,32,1,,2,5,2,2,3,4,5,2,2,4,4,3,2,3,2,2,5,Weekly
+11/03/2026 16:33:54,Club member,Business Administration,4th,Male,2,4,WhatsApp,7,around 5,37,~1,,2,3,4,2,5,2,2,3,4,4,3,4,3,3,2,3,6,Weekly
+11/14/2026 15:46:56,Student (not in a club),Business Administration,1st,Female,0,0,Outlook email,2,0,12,0,,3,2,0,2,3,1,2,2,2,5,4,2,3,3,2,3,5,Monthly
+11/14/2026 14:20:17,Club leader,Business Administration,3rd, Male,2,11,Instagram / X,15,4 groups,40,1,7.0,1,2,2,1,4,2,3,1,4,3,3,2,5,4,5,4,9,Weekly
+11/09/2026 10:28:06,Club member,engineering and architecture,3rd,MALE,3 or more,8,Friends (word of mouth),12,4,40min,2,,2,2,0,1,4,5,2,3,4,4,5,3,3,5,2,5,9,Weekly
+11/12/2026 11:28:16,Club member,Engineering & Architecture,4th,f,1,five,WhatsApp,6,2,28-30,1,,1,3,1,3,4,4,3,3,2,5,3,4,5,4,3,3,7,Weekly
+11/01/2026 12:29:52,Staff,Business Administration,Not a student,F,1,3,Outlook email,2,about 0,29,0,,3,4,1,2,3,2,2,4,3,4,4,2,4,4,2,3,7,Monthly
+11/09/2026 01:53:36,Club member,Business Administration,2nd,MALE,1,0,Friends (word of mouth),2,2,26,2,,3,3,2,4,3,2,3,2,3,3,4,3,4,3,3,2,7,Monthly
+11/03/2026 08:34:44,Student (not in a club),Engineering & Architecture,2nd,Female ,2,,Educate,0,0,20,0,,2,4,2,3,2,3,5,2,2,4,5,2,4,3,3,3,7,Weekly
+11/16/2026 10:28:13,Club member,Engineering & Architecture,3rd,MALE,1,4,LMS,2ema,2,~25,0,,1,3,2,4,3,3,3,3,2,5,2,3,4,3,2,3,5,Monthly
+11/14/2026 07:33:24,Club leader,Business Administration,4th,Female,2,7,Friends (word of mouth),?,4,70,3,~10,3,2,1,1,4,3,2,3,3,4,4,5,5,5,5,5,8,Daily
+11/10/2026 02:33:53,Club leader,Engineering & Architecture,3rd,male,2,10 events,LMS,12,3,63,-3,11,3,3,1,1,4,4,4,4,4,5,3,4,4,4,5,5,9,Daily
+11/05/2026 18:11:01,Club leader,Law,3rd,FEMALE,1,5 ,Instagram / X,10,6,40,1,17.0,3,3,2,3,3,3,3,3,4,5,4,4,3,5,4,3,6,Weekly
+11/04/2026 19:26:03,Faculty advisor,Engineering & Architecture,2nd,Female,1,0,Outlook email,13,3,45min,1+,8.0,3,4,3,2,5,3,3,,3,4,4,3,3,5,4,3,6,Monthly
+11/12/2026 06:36:13,Student (not in a club),Business Administration,2nd,Female,0,0,Outlook email,2 emails,1,29,0,,3,1,2,4,2,2,4,2,2,4,5,3,4,5,3,3,6,Weekly
+11/09/2026 09:31:30,Club leader,Business Administration,5th or above,Male,2,13,Instagram / X,14,7,67 minutes/week,1,Five,2,3,1,2,4,3,3,2,3,3,2,2,4,5,4,4,9,Daily
+11/06/2026 07:08:45,Student (not in a club),Bussiness admin,4th,FEMALE,0,1,WhatsApp,One,0,0,1,,3,5,1,4,1,3,4,4,1,4,3,2,5,3,3,1,5,Rarely
+11/15/2026 07:38:30,Student (not in a club),Business Administration,4th,Female ,0,one,Outlook email,1,approx 1,twenty,0,,3,4,0,2,2,1,4,4,3,4,3,3,4,4,2,2,2,Weekly
+11/06/2026 12:47:49,Student (not in a club),Law,2nd,Female ,0,0,Outlook email,4,-2,7,0,,2,5,2,3,2,1,3,3,2,4,3,4,3,4,3,2,3,Monthly
+11/03/2026 15:53:31,Student (not in a club),Bussiness admin,1st,Female ,0,1,WhatsApp,around 3,0,25,0,,3,3,,1,2,1,3,2,2,3,5,4,4,3,2,2,6,Monthly
+16/11/2026 12:49:29,Club member,Engineering & Architecture,1st,Male,1,3,Instagram / X,6,2,25,0,,4,3,0,1,4,2,2,5,3,3,3,4,4,4,3,2,3,Rarely
+06/11/2026 03:20:15,Club member,Engineering & Architecture,3rd,Female,1,0,WhatsApp,3,3,23,0,,2,4,0,2,3,2,4,2,2,4,4,4,4,3,2,3,5,Weekly
+11/18/2026 02:29:34,Student (not in a club),Engineering & Architecture,2nd,Male,0,2,WhatsApp,3,1,N/A,0,,3,2,2,3,2,3,3,4,2,5,4,2,4,4,3,2,5,Monthly
+11/14/2026 06:42:21,Student (not in a club),Law,4th,MALE,0,1,LMS,3,none,,0,,2,4,2,2,2,1,4,3,4,4,3,1,5,4,3,1,2,Rarely
+11/12/2026 00:43:04,Club member,Business Administration,1st,Male,1,3,Outlook email,7,3,31 to 33,0,,2,2,0,2,1,2,2,2,3,4,5,2,4,4,4,2,5,Monthly
+11/11/2026 03:40:18,Club member,Business Administration,2nd,Female,1,1,Outlook email,One,1,20,1,,3,3,2,3,3,2,1,2,3,5,4,3,4,3,3,2,2,Rarely
+11/16/2026 18:51:56,Student (not in a club),Law,1st,Female,0,0,WhatsApp,0,1,10,~1,,2,4,2,4,3,3,2,2,3,3,4,3,3,3,3,1,0,Rarely
+2026-11-08 09:04,Student (not in a club),Business Administration,2nd,M,0,one,WhatsApp,1,0,24,0.0,,1,3,2,3,4,1,5,3,3,5,5,3,4,4,3,2,5,Monthly
+14/11/2026 23:49:06,Club member,Law,5th or above,Female,1,0,Outlook email,6,2, 28,0,,2,5,2,2,3,2,3,3,2,4,3,4,3,4,3,1,2,Rarely
+11/11/2026 00:57:37,Club member,Business Administration,5th or above,male,1,7,Educate,none,5,23,1,,1,2,4,0,4,4,2,1,3,5,3,,4,4,2,3,5,Weekly
+11/15/2026 20:19:00,Student (not in a club),Business Administration,2nd,male,0,1,Outlook email,0,0,3,0,,3,2,3,4,1,2,4,4,2,4,3,4,3,4,3,1,2,Rarely
+11/11/2026 07:07:00,Club member,Engineering & Architecture,1st,Male,3 or more,9 to 11,WhatsApp,10,7,49,3,,2,3,1,1,3,3,3,3,5,4,5,4,3,4,2,3,4,Weekly
+11/01/2026 18:26:00,Club member,Business Administration,4th,,1,2,Instagram / X,4,1,19,0,,2,3,2,4,4,2,3,3,3,5,5,3,4,2,3,3,5,Weekly
+11/10/2026 06:02:57,Student (not in a club),BUSINESS ADMIN,3rd, Male,0,0,Instagram / X,2,2,4,2+,,2,4,4,2,4,3,4,4,4,5,3,3,4,4,2,3,5,Weekly
+11/02/2026 20:25:59,Student (not in a club),Business Administration,1st,Female,2,0,Friends (word of mouth),two,1,,1,,3,3,3,4,2,2,4,4,2,5,5,3,2,4,3,2,4,Monthly
+11/11/2026 09:14:32,Club member,Business Administration,3rd,Male,3 or more,4,WhatsApp,5,7,35,1,,3,3,2,3,3,2,2,4,4,3,4,4,4,5,3,3,5,Monthly
+11/16/2026 14:03:29,Club member,BUSINESS ADMIN,3rd,m,2,4,Friends (word of mouth),six,7,54,2,,2,3,1,1,4,3,3,2,3,4,3,2,3,4,3,3,5,Weekly
+2026-11-06 09:30,Staff,Business Administration,2nd,Male,2,3,Outlook email,11,4,41,,,2,3,1,1,5,2,4,3,2,4,3,2,5,5,2,3,6,Weekly
+11/11/2026 07:53:13,Club member,Business Administration,5th or above,ذكر,1,1,WhatsApp,8,0,24,1,,1,3,1,2,2,2,2,4,3,4,4,4,3,3,2,4,7,Weekly
+11/02/2026 20:47:06,Faculty advisor,Engineering & Architecture,Not a student,Female,1,1 events,WhatsApp, 11,2,39,4,5.0,2,3,3,1,4,4,4,4,5,5,4,2,4,5,3,4,8,Weekly
+11/02/2026 21:20:26,Club member,Business Adminstration,4th,Male,3 or more,5,Outlook email,16,4,45,,,1,5,4,2,3,1,3,3,4,5,4,3,4,4,3,3,6,Monthly
+11/18/2026 06:34:58,Staff,Business Administration,Not a student,Female ,1,2+,WhatsApp,3,4,23,0-2,,0,1,2,2,3,2,2,3,3,4,4,4,3,4,3,2,4,Weekly
+11/19/2026 21:22:44,Club member,Business Administration,5th or above,Male ,1,approx 5,WhatsApp,10,Three,40,0,not a leader,4,3,2,2,3,1,3,4,3,5,4,3,4,5,3,3,5,Daily
+19/11/2026 23:22:07,Club member,Business Administration,3rd,Female,1,,Outlook email,7,2,35,about 0,,2,3,5,3,3,2,1,3,4,5,4,3,3,4,3,2,2,Monthly
+11/14/2026 06:28:39,Club member,Business Administration,4th,f,1,2,Friends (word of mouth),8,3,about 35,2,,1,4,1,2,4,3,3,2,4,5,3,3,3,4,2,3,6,Weekly
+11/05/2026 22:35:29,Student (not in a club),Engineering & Architecture,3rd,FEMALE,0,0 events,WhatsApp,2-4,1,17,1,,1,2,2,4,2,3,3,1,2,4,3,2,3,4,3,2,3,Monthly
+11/19/2026 11:53:31,Student (not in a club),Bussiness admin,5th or above,Male ,0,0,Friends (word of mouth),0-2,1,21,1,,2,3,1,1,2,3,5,3,1,5,4,4,3,5,2,3,5,Monthly
+2026-11-03 21:19,Club member,Law,1st,Male ,1,4,Outlook email,6,2,35,2,,4,2,1,3,3,3,2,2,3,4,4,2,3,3,3,3,7,Monthly
+11/14/2026 19:30:37,Club member,Law,2nd,Male,2,around 5,WhatsApp,7,2-4,44,3,,2,4,0,3,3,3,2,3,3,4,4,4,5,3,2,3,7,Monthly
+11/19/2026 22:48:25,Club member,Engineering & Architecture,2nd,m,3 or more,8,Outlook email,9 to 11,6,66,1,,1,5,1,1,4,3,2,2,3,5,5,3,2,3,2,3,,Weekly
+11/13/2026 08:23:48,Club leader,Law,4th,Male ,1,4,WhatsApp,13,3,around 45,1,10.0,3,3,2,2,4,3,3,1,5,5,2,4,5,4,4,4,8,Daily
+11/12/2026 19:28:10,Club member,Business Administration,4th,Male,1,2,WhatsApp,9,2,38+,1,,2,3,1,1,3,2,2,5,4,3,4,2,3,4,1,4,8,Daily
+11/16/2026 08:51:56,Club member,Eng.,3rd,Male ,1,0,Instagram / X,3,3 ,30,zero,,0,4,3,1,4,2,3,3,2,5,2,4,4,2,4,3,6,Monthly
+11/14/2026 06:28:39,Club member,Business Administration,4th,f,1,2,Friends (word of mouth),8,3,about 35,2,,1,4,1,2,4,3,3,2,4,5,3,3,3,4,2,3,6,Weekly
+11/20/2026 01:27:49,Club member,LAW,5th or above,M,2,around 4,WhatsApp,7,0,12,1,,3,3,1,3,3,3,3,3,2,5,4,4,4,5,3,4,7,Daily
+11/14/2026 04:00:57,Student (not in a club),Law,3rd,Male,0,1,Friends (word of mouth),2ema,1gro,0,1,,3,2,2,4,4,2,4,3,1,4,2,1,3,4,2,2,4,Monthly
+11/03/2026 10:55:56,Student (not in a club),laww,4th,female,0,0,WhatsApp,3,1,15,1,,3,4,2,3,3,1,5,3,3,5,3,1,5,3,3,3,6,Monthly
+11/01/2026 09:28:51,Staff,busniess,Not a student,MALE,1,1,Instagram / X,7,2,26,1,,2,3,0,2,3,2,3,2,2,4,4,3,4,3,3,2,2,Rarely
+11/17/2026 17:20:01,Club member,Business Administration,1st,Male,1,6,WhatsApp,6,1,32,1,,2,4,2,2,2,3,4,3,3,4,4,2,3,4,3,3,7,Monthly
+11/08/2026 02:30:13,Club member,Engineering & Architecture,1st,Male,1,2,Outlook email,5,0,17,1,,1,4,1,3,3,2,3,4,2,2,2,3,4,4,2,3,6,Weekly
+11/05/2026 13:02:26,Staff,Business,Not a student,Male,1,2,LMS,7,2,32,1,,1,3,1,3,4,3,4,,3,4,3,4,4,3,2,4,6,Daily
+11/15/2026 08:20:25,Club member,Engineering & Architecture,4th,Female,3 or more,4,Instagram / X,7,5,36,0,,1,3,1,2,3,3,1,2,4,5,3,2,5,5,3,3,5,Weekly
+03/11/2026 20:34:53,Club leader,Business Administration,3rd,FEMALE,1,5,Outlook email,8,4,33 minutes,1,10.0,2,3,2,1,3,2,3,2,1,3,5,4,4,3,5,3,6,Monthly
+14/11/2026 23:34:51,Student (not in a club),Law,1st,MALE,0,0,LMS,2 ,0+,18,0,,3,2,2,3,3,1,4,3,3,5,4,3,2,5,2,2,4,Weekly
+11/16/2026 14:49:49,Student (not in a club),Business Administration,1st,Female,0,1,Friends (word of mouth),2,1,23,about 0,,3,3,1,4,3,2,4,4,3,3,4,3,4,4,2,2,5,Rarely
+2026-11-19 01:48,Club member,Business Administration,2nd,Male,1,7,Outlook email,6,1,36,1,,4,2,3,1,2,2,4,5,2,4,4,3,4,4,1,2,5,Monthly
+11/04/2026 21:09:20,Club member,Business Administration,1st, Male,2,2,Friends (word of mouth),6,5,25,One,,1,1,3,3,4,2,2,3,3,4,5,3,4,3,2,4,6,Daily
+11/02/2026 14:51:38,Club member,Business Administration,2nd,Male,2,6,Instagram / X,9,5,36,1,,2,1,2,2,4,2,3,3,5,4,2,3,3,4,3,4,6,Weekly
+11/10/2026 06:35:13,Club member,Law college,2nd,Male,2,9 events,Instagram / X,11,2,32,1,,1,2,3,4,4,2,3,4,3,4,3,3,3,3,3,3,7,Monthly
+11/07/2026 03:42:21,Club member,Engineering & Architecture,1st,Male,2,9eve,Friends (word of mouth),5+,6,39,2,,2,3,2,3,3,2,2,2,2,4,4,4,4,4,1,3,6,Weekly
+2026-11-04 01:21,Club member,laww,4th,Female,1,3eve,Friends (word of mouth),7,,28,0,,2,3,2,3,4,2,4,2,3,4,3,5,3,3,2,2,3,Monthly
+11/07/2026 03:45:02,Club member,Business Administration,4th,Female,2,6,Instagram / X,6,3,22,0,,1,3,2,3,3,2,3,3,4,4,4,3,4,4,3,4,6,Daily
+11/10/2026 18:34:51,Club member,Business Administration,3rd,Male ,2,-,LMS,nine,4,47,0 to 2,,2,2,0,2,3,3,2,2,5,4,2,4,3,3,2,4,5,Daily
+11/17/2026 22:52:18,Student (not in a club),Engineering & Architecture,3rd,male,0,0,Instagram / X,3,1,18,2,0,2,5,2,3,3,3,3,3,3,5,4,3,2,4,2,4,8,Weekly
+11/11/2026 14:41:44,Club leader,Engineering & Architecture,3rd,FEMALE,3 or more,6,WhatsApp,17-19,9,87,,22.0,2,2,1,1,5,3,3,1,5,4,3,4,4,5,4,4,7,Weekly
+2026-11-03 07:21,Student (not in a club),business,5th or above,Female,0,1,Outlook email,3,approx 1,21,0,,1,4,2,2,3,3,4,4,3,4,4,4,3,4,3,2,4,Monthly
+11/12/2026 16:07:59,Club member,IT,2nd,Female,3 or more,10,Outlook email,13 to 15,7,53,1,,,1,1,2,4,1,2,5,3,4,3,3,4,5,2,4,8,Daily
+11/17/2026 21:23:24,Club member,Business Administration,3rd,f,2,6,Friends (word of mouth), 2,five,10 minutes,1.0,,3,3,2,4,4,2,4,3,3,4,4,3,3,2,3,2,1,
+11/17/2026 04:01:34,Club leader,Business Administration,5th or above,Female,1,3,WhatsApp,10,2,37,1,7.0,2,3,4,1,3,3,2,4,3,4,3,4,4,4,4,4,8,Daily
+11/16/2026 16:20:24,Club member,Business Administration,3rd,Male,1,6,Instagram / X,6,0,22-24,0,,0,2,2,2,2,2,2,2,3,4,3,2,2,4,1,2,3,Monthly
+11/06/2026 19:59:26,Club member,Engineering & Architecture,2nd,Male,1,2,Educate,5+,0+,23,0,,1,3,1,4,3,3,1,3,2,4,4,3,4,5,2,2,3,Rarely
+11/05/2026 18:24:53,Club member,Law,2nd,Female ,1,1,Friends (word of mouth),5,3,50,4,,2,4,1,3,4,3,1,4,4,4,3,3,3,4,2,2,3,Monthly
+11/05/2026 22:45:52,Club leader,Engineering & Architecture,5th or above,Male,1,,Instagram / X,10 emails/week,5,52,~1,10.0,2,3,2,4,3,2,4,4,3,4,4,2,3,4,4,3,6,Monthly
+11/04/2026 04:29:54,Club member,Information Systems,4th,Female,1,1+,WhatsApp,3,3,13,0,,0,3,3,2,3,2,3,4,4,4,3,5,5,5,1,4,7,Daily
+11/13/2026 02:07:25,Club leader,Engineering & Architecture,4th,Male,1,2,WhatsApp,13.0,5,65 to 67,3,5.0,2,1,2,2,4,3,2,3,3,5,3,3,3,4,4,3,6,Monthly
+11/15/2026 01:12:55,Student (not in a club),Law,2nd,female,0,2,WhatsApp,5,0,19,0,,0,3,2,3,2,1,4,3,2,4,4,3,4,5,2,2,3,Rarely
+11/12/2026 09:47:32,Faculty advisor,COBA,Not a student,f,1,3,Outlook email,14+,3,43,2,6.0,0,3,2,0,3,4,2,2,4,5,4,2,4,4,3,5,10,Daily
+11/02/2026 04:55:57,Student (not in a club),Law,4th,female,0,0,WhatsApp,Two,0,about 15,0,,2,5,1,4,1,3,2,4,2,4,3,4,4,3,2,1,5,Rarely
+2026-11-10 08:14,Club member,Law college,4th,Male,1,1,WhatsApp,13,1,24,3,,4,4,2,1,3,4,3,3,3,3,5,5,3,4,1,4,7,Weekly
+11/03/2026 10:26:00,Club member,Law,2nd,Male,2,5,WhatsApp,2,لا يوجد,24 minutes,0,,2,3,1,1,3,2,3,4,3,3,4,4,2,5,2,2,5,Weekly
+2026-11-06 22:41,Student (not in a club),Law,2nd,m,0,1,Friends (word of mouth),7,0,23,0,-,1,3,4,2,3,2,4,3,1,4,5,2,3,4,2,2,4,Rarely
+11/14/2026 00:59:47,Club leader,Engineering & Architecture,4th,أنثى,2,20,Friends (word of mouth),11,12,77,1,idk,1,2,2,2,5,1,3,5,5,4,4,4,3,4,4,4,8,Daily
+11/13/2026 00:06:33,Club member,Business Administration,3rd,Female,1,3,WhatsApp,3ema,4,n/a,3,,2,3,2,3,3,3,3,3,2,5,4,4,3,3,3,3,5,Monthly
+11/17/2026 15:28:35,Club member,Engineering & Architecture,4th,Female,1,3,Friends (word of mouth),999,approx 1,8,0,,2,4,1,3,3,1,3,3,4,4,3,3,3,3,2,3,5,Monthly
+11/17/2026 12:43:19,Club leader,Business Administration,5th or above,Female ,3 or more,14,Friends (word of mouth),21,5,81 minutes,1+,13.0,2,3,1,1,5,3,3,2,4,5,4,4,5,5,5,4,8,Weekly
+11/01/2026 19:14:51,Club leader,Business Administration,3rd,Male,3 or more,10,Outlook email,17,7,77,1,5.0,3,1,4,1,4,2,3,2,5,4,4,4,3,5,4,4,7,Weekly
+2026-11-09 08:51,Club member,Business Administration,1st,Female,2,5,Outlook email,~2,1,3,0,,2,4,2,3,2,2,3,1,4,5,4,3,4,4,3,2,3,Rarely
+11/10/2026 14:56:21,Club leader,Law,3rd,Male,2,10,Instagram / X,9,5,32,3,7.0,3,3,2,2,4,3,2,5,5,5,4,3,3,4,4,4,6,Weekly
+11/16/2026 22:59:49,Student (not in a club),Business Administration,3rd,Male,0,1,Instagram / X,0,1,3,0,,1,3,,2,2,1,5,3,3,5,3,3,5,3,4,2,5,Rarely
+11/09/2026 17:04:24,Student (not in a club),BUSINESS ADMIN,3rd,Female,0,0,Friends (word of mouth),2,~0,5,0,,2,2,2,4,3,2,4,4,2,3,4,4,4,3,2,1,5,Rarely
+11/09/2026 23:30:15,Club member,engineering and architecture,4th,female,1,3,Educate,4,2,30,0,,0,3,2,3,3,2,2,3,1,4,3,4,3,3,3,3,4,Rarely
+11/04/2026 03:51:31,Student (not in a club),Engineering & Architecture,3rd,male,0,2,WhatsApp,3,1,25,0,,2,3,0,4,3,4,5,4,2,3,5,4,4,5,2,2,5,Rarely
+11/03/2026 07:01:40,Student (not in a club),laww,3rd,Male,0,0,Instagram / X,0,0 to 1,~11,0,,2,4,,4,2,1,4,3,2,5,3,2,2,4,3,2,5,Monthly
+19/11/2026 08:53:29,Club member,Law,2nd,ذكر,1,3,LMS,9,3,44,0,,2,4,1,1,3,1,3,4,3,4,4,4,3,4,2,4,8,Weekly
+11/07/2026 07:10:44,Staff,Engineering & Architecture,Not a student,Female ,1,1,WhatsApp,around 7,2,24 minutes/week,0,,1,3,2,2,3,2,3,2,4,3,5,3,3,4,3,3,6,
+2026-11-11 18:36,Student (not in a club),Business Administration,1st,FEMALE,0,0,Outlook email,zero,1,6,0+,,3,3,0,1,2,1,5,3,3,5,4,1,2,3,2,2,5,Monthly
+11/08/2026 03:07:45,Student (not in a club),Business Administration,4th,Female,0,one,Outlook email,1ema,0,8,0,,2,3,3,3,2,4,3,4,2,4,3,2,3,4,2,3,7,Weekly
+11/07/2026 21:02:36,Student (not in a club),Engineering & Architecture,5th or above,F,0,0,Instagram / X,3,0,0min,1,not a leader,1,3,2,5,3,1,5,,3,5,4,3,3,2,2,3,6,Monthly
+11/08/2026 15:08:16,Student (not in a club),BUSINESS ADMIN,3rd,male,0,around 0,Instagram / X,3,1,approx 18,2,,1,3,2,2,4,2,3,3,3,4,4,4,2,5,3,3,6,Weekly
+11/15/2026 22:50:57,Club member,Business Administration,2nd,ذكر,1,4,Outlook email,3,0,31,0,no,2,2,3,3,4,2,2,3,3,4,5,2,3,4,2,2,5,Rarely
+11/07/2026 17:22:40,Student (not in a club),laww,2nd,Male,0,0,LMS,2,0-2,14,1,,2,3,1,3,2,2,3,4,1,5,3,2,4,4,3,3,6,Weekly
+11/05/2026 05:18:53,Student (not in a club),Business Administration,4th,Male,0,1 ,WhatsApp,1,0,14,about 0,,4,3,2,5,2,1,4,,3,3,4,4,5,3,2,2,5,Monthly
+11/02/2026 17:16:46,Student (not in a club),Business Administration,5th or above,Female,0,1,Outlook email,about 2,0,about 25,0,,2,4,2,3,2,2,3,2,2,4,3,3,2,2,2,2,5,Weekly
+11/10/2026 08:04:23,Club leader,BUSINESS ADMIN,4th,male,3 or more,8,WhatsApp,19+,8,93,1,~9,2,1,2,0,5,3,2,2,3,4,3,4,4,5,4,4,8,Weekly
+11/07/2026 07:26:01,Club member,BUSINESS ADMIN,4th,F,3 or more,9,WhatsApp,14 emails/week,5,61 minutes/week,2,,4,1,2,3,5,2,3,2,4,3,3,2,5,4,3,3,5,Monthly
+11/19/2026 22:21:46,Club member,Engineering & Architecture,2nd,Female,2,4,Instagram / X,10,1,43,1,,3,4,3,3,3,2,3,2,3,4,4,2,4,4,2,4,8,Weekly
+2026-11-05 00:20,Faculty advisor,Business Administration,Not a student,m,1,3,Educate,8,1,31,0,~7,3,3,2,4,3,1,3,3,2,4,3,4,4,5,5,3,4,Weekly
+11/17/2026 20:57:51,Club member,Computer Science,2nd,MALE,3 or more,5,WhatsApp,10,8,65,1,,1,3,3,2,5,3,3,3,4,3,3,3,4,4,2,4,8,Weekly
+11/15/2026 15:55:30,Club member,Business Administration,2nd,Female,1,5,Outlook email,~3,3,24,0,,1,4,2,1,2,2,3,4,2,4,4,4,4,4,2,2,3,Monthly
+11/04/2026 20:56:48,Club member,Law,1st,Female ,3 or more,1,WhatsApp,12,10,55 minutes,2,,2,2,4,3,5,4,1,3,4,4,4,2,5,4,3,4,8,Weekly
+11/16/2026 22:31:40,Club member,Engineering & Architecture,3rd,female,1,5.0,WhatsApp,3,3,28,zero,,1,3,1,3,3,2,2,2,3,4,2,4,3,4,2,2,3,Rarely
+11/19/2026 11:34:22,Student (not in a club),Engineering & Architecture,3rd,Female,0,2,WhatsApp,1,0,4,0.0,,1,3,4,2,2,1,4,4,3,4,4,3,3,4,3,2,2,Monthly
+18/11/2026 04:41:16,Student (not in a club),COBA,4th, Male,0,0,Outlook email,0,0,9,1,,2,3,1,2,2,2,5,4,4,5,5,2,5,3,3,3,6,Weekly
+11/19/2026 03:10:20,Club member,Business Administration ,1st,Female,3 or more,?,WhatsApp,13,5,56.0,approx 1,,2,2,1,3,4,4,2,3,3,5,3,3,5,4,3,3,7,Weekly
+11/18/2026 22:08:03,Student (not in a club),Engineering & Architecture,2nd,أنثى,0,1,WhatsApp,2,0 to 2,30,2,,3,3,2,4,1,2,2,3,2,4,4,2,4,5,2,2,4,Monthly
+11/09/2026 07:56:33,Club member,Business Administration,2nd,m,1,1,Outlook email,2,about 2,15,0,,4,4,0,5,3,4,2,3,4,5,5,4,4,4,2,2,4,Rarely
+11/05/2026 01:36:02,Student (not in a club),Business Administration,2nd,m,0,2,Outlook email,approx 2,1,22-24,,,3,3,2,4,3,2,5,2,2,4,3,3,4,4,2,1,3,Monthly
+11/08/2026 08:16:07,Club member,Engineering,3rd,Female ,2,4,Instagram / X,13,5+,51,2,,4,3,3,1,4,3,2,3,5,4,5,3,4,5,2,4,6,Weekly
+11/13/2026 21:30:17,Club member,Business Administration,4th,Female ,3 or more,11,WhatsApp,12,3+,about 64,2,,1,3,2,3,4,5,3,2,4,5,3,3,5,3,3,3,7,Weekly
+11/03/2026 16:44:29,Faculty advisor,Law,Not a student,Female,1,,WhatsApp,11,3,36,0,13+,0,4,3,3,4,1,2,4,3,5,4,4,3,3,4,2,3,Monthly
+11/16/2026 01:21:28,Staff,Engineering & Architecture,Not a student,MALE,2,Four,Outlook email,around 8,4,43,0,,1,2,2,2,4,2,1,4,3,3,4,3,4,3,2,4,6,Daily
+11/08/2026 23:46:10,Student (not in a club),Business Administration,3rd,Female,0,0,WhatsApp,2,0 to 1,24,0,,0,4,1,2,1,3,4,3,4,4,3,3,3,4,1,3,8,Monthly
+11/13/2026 13:05:11,Club leader,Business Administration,3rd,M,2,7+,Outlook email,8,5,47 ,Two,15+,4,2,2,3,3,2,3,3,3,4,4,3,4,5,5,4,7,Weekly
+11/18/2026 12:54:49,Club leader,Law,5th or above,F,1,6,Friends (word of mouth),10+,1,32,2,,2,3,3,1,3,3,4,3,4,4,4,4,4,5,4,4,6,Weekly
+11/02/2026 03:13:14,Club leader,Law,3rd,F,1,7,WhatsApp,9-11,2,21min,2,14.0,2,3,1,1,2,3,2,3,3,4,4,3,5,5,3,4,7,Weekly
+11/16/2026 04:42:38,Club member,Engineering & Architecture,3rd,أنثى,2,5,WhatsApp,9 emails/week,9,57,approx 1,,2,0,1,3,4,3,3,4,3,3,3,3,3,4,2,5,10,Daily
+11/08/2026 20:23:19,Student (not in a club),Business Adminstration,1st,Male,0,3,WhatsApp,4,0 ,13,0,,3,5,2,4,1,1,4,3,3,4,4,3,3,4,2,1,2,Rarely
+11/15/2026 07:24:01,Student (not in a club),engineering and architecture,2nd,Male,0,none,WhatsApp,6,0gro,16,4,,3,5,2,3,4,4,5,,3,5,4,3,4,4,3,4,7,Daily
+11/03/2026 13:58:38,Club member,Engineering & Architecture,4th,Female,1,3,WhatsApp,3,2,39,2,,3,3,1,2,4,3,2,1,2,4,4,2,5,2,3,2,6,Monthly
+10/30/2026 21:06:52,Student (not in a club),Test,3rd,x,0,1,Instagram / X,test,1+,15,0,,3,3,0,4,2,1,3,4,3,4,4,3,3,3,3,2,4,Daily
+2026-11-03 10:21,Club member,Law,2nd,Male,2,5,WhatsApp,2,لا يوجد,24 minutes,0,,2,3,1,1,3,2,3,4,3,3,4,4,2,5,2,3,5,Weekly
+11/08/2026 19:33:04,Club member,Business Administration,3rd,Male,2,2,Instagram / X,5,four,25,1eve,,2,3,2,2,4,2,3,4,3,4,4,3,4,3,1,2,3,Monthly
+11/07/2026 10:16:02,Student (not in a club),Engineering & Architecture,1st,female,0,0,WhatsApp,0,2,27,0,,3,4,1,3,3,2,4,4,3,4,4,4,3,4,3,2,3,Monthly
+11/12/2026 08:28:58,Club member,Law,3rd,أنثى,2,9,Instagram / X,8,4,44,0,,2,2,3,1,4,2,4,3,4,4,5,2,4,2,2,4,8,Weekly
+11/05/2026 20:02:08,Student (not in a club),Law,1st,Male ,0,one,WhatsApp,2,0,17,0,,3,4,3,3,3,2,3,3,2,4,3,3,3,4,2,2,3,Monthly
+11/15/2026 14:03:52,Club member,Engineering & Architecture,4th,F,1,2 ,Friends (word of mouth),2,1,22,about 1,,2,4,3,2,4,3,2,4,4,4,3,4,3,5,3,3,5,
+11/02/2026 01:04:23,Club member,Business Adminstration,1st, Male,1,1,Instagram / X,5,3,about 25,2,,1,3,2,3,4,3,2,3,3,4,4,4,4,4,1,3,8,Monthly
+11/01/2026 16:02:36,Club member,Business Administration,2nd,,2,7,WhatsApp,3, 3,30,1,,2,3,2,5,4,4,3,3,2,4,4,2,3,5,2,2,4,Monthly
+11/10/2026 22:38:07,Club member,Engineering & Architecture,3rd,f,2,4,Instagram / X,1,3,20,3,,1,1,0,4,3,3,3,4,3,4,3,2,4,4,1,3,5,Monthly
+2026-11-03 12:48,Club leader,COBA,4th,Male,2,Eight,WhatsApp,approx 8,around 4,about 45, 0,16 days,2,2,3,2,4,3,3,4,4,4,3,3,3,5,5,5,10,Weekly
+12/11/2026 22:39:07,Club member,busniess,3rd,Male,3 or more,5,Friends (word of mouth),7,approx 2,36,1,,4,3,3,1,3,1,3,3,3,5,4,2,3,4,2,3,7,Monthly
+11/11/2026 16:03:23,Student (not in a club),Law,2nd,أنثى,0,0,Instagram / X,2,,0,2,,2,5,2,2,1,3,5,3,3,4,4,3,4,4,2,3,6,Monthly
+11/13/2026 18:08:17,Faculty advisor,Engineering & Architecture,Not a student,Male,1,1,WhatsApp,16,0,52,0,2 weeks,2,4,2,1,4,1,3,2,3,5,3,4,4,5,4,4,8,Weekly
+11/18/2026 23:52:06,Staff,Architecture,Not a student,MALE,1,7,WhatsApp,3,one,4,1,,2,5,2,2,2,2,3,4,5,4,3,4,3,2,2,4,8,Weekly
+11/06/2026 23:09:22,Student (not in a club),Engineering & Architecture,4th,female,0,1,Outlook email,2,0,5+,0,,1,3,2,4,2,1,3,3,2,4,5,3,5,4,1,3,7,Weekly
+11/11/2026 04:23:46,Club leader,Engineering & Architecture,5th or above, Male,2,14,WhatsApp,13,3,57,0,4+,1,3,1,2,4,1,3,3,4,5,3,5,5,4,4,3,10,Weekly
+11/04/2026 08:20:16,Club member,law ,3rd,,1,0,Instagram / X,6,0,16,0-2,,3,4,3,3,2,1,4,3,4,5,5,5,4,3,2,2,2,Rarely
+11/09/2026 05:31:34,Faculty advisor,Law,2nd,m,2,2,Outlook email,16,2,68,One,2.0,2,5,4,1,3,2,2,1,4,4,3,3,5,4,4,4,8,Monthly
+11/15/2026 13:30:19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+11/03/2026 07:57:50,Club member,Engineering & Architecture,2nd,f,2,5,Instagram / X,9,5,,0,,2,3,1,1,4,3,2,3,4,3,4,2,3,4,2,3,5,Monthly
+11/16/2026 21:19:34,Club member,Bussiness admin,3rd,f,2,6,Instagram / X,8,4,29,0+,,1,2,1,2,2,2,4,2,2,5,3,3,4,3,3,4,7,Weekly
+11/17/2026 04:58:49,Club member, Engineering ,4th,,1,3,WhatsApp,4,0,23 minutes,2,,1,4,4,2,3,2,3,1,3,3,4,3,3,3,1,2,4,Monthly
+11/10/2026 02:43:43,Club member,Engineering & Architecture,2nd,male,1,2,WhatsApp,2,4,24,1,,0,2,2,2,2,2,4,1,2,5,3,4,3,4,2,3,5,Monthly
+11/19/2026 16:58:22,Staff,Business Administration,Not a student,FEMALE,2,0,Instagram / X,8,6,39,2,,2,2,1,2,5,4,2,3,3,5,3,2,3,3,2,4,9,Weekly
+16/11/2026 07:40:05,Student (not in a club),Business Administration ,5th or above,Female,0,0,WhatsApp,4,1,30,0,,0,3,2,3,3,1,3,4,3,4,3,4,4,4,2,2,4,Monthly
+11/19/2026 19:18:08,Club member,MIS,3rd, Male,2,7 ,LMS,11,0,47,0,,3,4,2,4,3,2,2,5,2,4,3,3,4,2,3,3,5,Weekly
+11/01/2026 16:04:40,Staff,Business Administration,Not a student,F,1,1,WhatsApp,1200,Six,38,2,,1,2,1,1,4,2,3,3,1,3,4,3,4,4,3,3,6,Weekly
+11/13/2026 07:24:49,Club leader,Business Administration,4th,Male,1,5,LMS,9+,3,42+,0+,5.0,2,2,2,2,5,1,3,4,2,5,5,5,4,3,4,4,10,Weekly
+11/12/2026 02:24:29,Club member,Law,5th or above,Female,3 or more,12,WhatsApp,11,approx 3,36,not sure,,2,3,1,3,4,3,3,3,4,4,2,4,4,2,3,4,7,Daily
+2026-11-01 21:26,Club member,Business Administration,3rd,Female,2,2 events,WhatsApp,9,6gro,57,1,,2,4,4,3,3,2,3,3,4,5,3,4,3,3,2,3,7,Weekly
+11/03/2026 00:01:32,Student (not in a club),Engineering & Architecture,4th,Female,0,none,Instagram / X,3,0 groups,25,1,,4,3,1,4,1,4,4,2,1,5,4,2,5,2,3,2,5,Monthly
+11/05/2026 06:56:55,Faculty advisor,business,Not a student,Female,1,5,Instagram / X,12+,2+,45,2,approx 9,1,4,1,1,3,4,2,3,2,3,3,2,5,5,5,4,8,Weekly
+11/02/2026 10:32:16,Club leader,Business Administration,4th,Male,3 or more,15,WhatsApp,18,6,62,0,19.0,2,2,2,0,4,2,2,3,5,4,3,5,3,3,5,5,10,Daily
+11/15/2026 10:55:25,Club member,Business Administration,4th,Female,1,4,Outlook email,4,1,around 24,1,,1,4,2,1,3,2,1,5,3,5,3,5,4,3,2,3,6,Monthly
+11/07/2026 04:38:50,Faculty advisor,engineering and architecture,Not a student,Male,1,3,Outlook email,12,5,67,1,4day,0,3,1,2,5,3,4,3,3,4,2,5,3,4,3,3,7,Monthly
+11/09/2026 15:37:28,Club leader,Business Administration,3rd,Female,2,8,WhatsApp,15,8,56+,2,6.0,5,2,3,1,4,4,3,4,3,4,4,3,4,5,4,5,8,Daily
+11/06/2026 05:35:09,Staff,engineering and architecture,Not a student,Female,1,1,WhatsApp,6,,20,0,,,2,1,3,4,2,3,2,3,5,4,5,3,3,3,2,4,Monthly
+11/04/2026 15:47:42,Club member,Business Administration,2nd,Male,1,1,WhatsApp,8+,1,35,1,,4,4,1,2,4,3,2,3,2,3,2,4,3,4,3,3,,Weekly
+11/06/2026 16:32:29,Club member,Business Administration,4th,Male,2,4,WhatsApp,9,4,53,0,,2,2,2,3,4,3,4,3,3,3,5,3,4,4,3,3,4,Weekly
+11/15/2026 22:55:09,Student (not in a club),Engineering & Architecture,2nd,M,0,Zero,WhatsApp,3,0,~20,Zero,,2,3,3,1,1,1,2,2,4,5,3,4,4,4,3,1,4,Monthly
+11/12/2026 18:29:47,Student (not in a club),Business Administration,2nd,Female,0,1,Educate,4,1,26,0,,1,4,1,1,4,3,3,2,3,3,5,2,3,5,3,2,5,Monthly
+11/16/2026 21:54:35,Staff,Bussiness admin,Not a student,Female,1,3,Outlook email,5,2,35-37,0,,1,4,2,2,3,2,2,3,2,4,4,4,4,3,2,2,3,Weekly
+10/30/2026 21:04:11,Club member,test,2nd,test,1,3,Outlook email,123,0 to 1,,1,,3,5,1,1,4,3,4,3,3,3,3,1,3,3,3,3,8,Monthly
+11/07/2026 06:10:50,Club leader,busniess,4th,ذكر,2,7,Friends (word of mouth),27,6,98,3,3.0,1,1,0,2,5,4,4,4,4,5,4,4,3,5,4,5,10,Daily
+11/07/2026 15:43:31,Club leader,Engineering & Architecture,3rd,Male ,2,3,WhatsApp,around 13,7+,73,1,15.0,1,3,1,2,4,2,2,4,3,5,4,5,5,5,5,4,8,Daily
+11/13/2026 21:22:32,Student (not in a club),Law,3rd,FEMALE,0,1,LMS,two,1,12,0,,2,4,,2,3,3,3,4,2,3,3,3,2,4,2,3,6,Monthly
+11/08/2026 22:21:26,Club leader,Engineering & Architecture,3rd,Female ,2,?,Outlook email,11,5,half an hour,1,7.0,0,2,2,2,4,3,3,2,5,4,3,5,4,5,5,5,10,Daily
+11/14/2026 01:51:10,Club leader,Law,4th,MALE,1,2eve,Instagram / X,7,5,30,2,10+,1,3,4,3,3,2,3,2,3,4,2,4,4,5,5,4,7,Monthly
+11/13/2026 22:04:14,Staff,Engineering & Architecture,Not a student,Female,2,5,Outlook email,12,7,51min,1,,2,1,,3,4,2,3,3,3,5,3,5,5,5,3,3,4,Daily
+2026-11-11 17:57,Club leader,Business,4th,Male,2,5,WhatsApp,20,1,71,2,,3,2,2,1,5,2,4,,5,5,5,5,4,4,5,5,10,Daily
+11/03/2026 17:58:50,Club member,Business Administration,4th,Male,3 or more,10,,~11,2,approx 40,0 to 2,,2,0,3,1,3,2,2,1,3,4,2,2,4,5,2,4,7,Weekly
+11/08/2026 17:38:00,Club member,Business Administration,2nd,Female,1,3 events,WhatsApp,8,1,13 minutes,1,,2,4,3,3,3,1,3,2,3,4,4,2,3,3,1,2,2,Monthly
+11/06/2026 22:15:12,Staff,Eng.,Not a student,Male,1,3,WhatsApp, 6,1,41,1,,2,2,1,2,1,3,4,4,2,5,3,4,3,3,2,4,9,Weekly
+11/10/2026 23:13:15,Club leader,Law,3rd,prefer not to say,3 or more,9,Outlook email,14,4,53,0,8.0,3,5,0,0,5,1,3,4,4,5,4,4,4,4,5,4,6,Daily
+11/11/2026 13:05:39,Student (not in a club),Architecture,5th or above,F,0,1,Friends (word of mouth),1,0,15 minutes,1 events,,2,3,2,4,2,2,4,4,2,5,4,3,5,2,1,2,2,Monthly
+11/15/2026 08:20:25,Club member,Engineering & Architecture,4th,Female,3 or more,4,Instagram / X,7,5,36,0,,1,3,1,2,3,3,1,2,4,5,3,2,5,5,3,3,5,Weekly
+11/12/2026 00:40:28,Student (not in a club), Engineering ,4th,Male,2,0,Instagram / X,4,0,33,0eve,,0,4,2,4,3,2,4,1,2,5,4,2,3,2,2,2,4,Monthly
+11/17/2026 06:42:44,Club leader,Business Administration,3rd,FEMALE,2,5,WhatsApp,18,4,77,four,17.0,4,2,2,1,5,3,2,2,3,4,3,3,5,5,4,4,8,Daily
+11/11/2026 18:06:45,Club member,Law,3rd,Male,2,7 events,Instagram / X,11,1,32,3,,5,3,3,1,3,3,3,2,3,4,3,3,4,5,2,4,9,Weekly
+2026-11-07 23:29,Student (not in a club),COBA,3rd,male,0,0,WhatsApp,1-3,1,0,~0,,3,5,4,4,2,1,4,1,2,4,3,3,4,3,2,1,4,Rarely
+11/19/2026 03:58:53,Club member,Law,5th or above,f,1,approx 2,WhatsApp,8,3,33,2,,2,4,0,4,5,3,3,5,4,5,3,2,3,5,4,4,6,Weekly
+11/20/2026 02:00:19,Student (not in a club),Bussiness admin,4th,Male ,0,0eve,Instagram / X,4,0,not sure,0,N/A,4,5,3,3,2,1,3,4,3,4,4,3,4,3,2,2,5,Rarely
+11/20/2026 03:39:04,Staff,Business Administration,Not a student,Male,2,3,WhatsApp,3,7,38,1,,1,3,1,3,5,2,3,2,2,4,5,2,4,4,3,3,5,Daily
+11/09/2026 04:25:51,Club member,Law,1st,female,3 or more,6,Friends (word of mouth),about 11,11,62,3,,2,3,4,2,4,3,4,4,4,4,4,3,4,3,3,5,,Daily
+11/02/2026 22:10:07,Club member,law ,3rd,Male,1,3,Instagram / X,~7,2,36+,2,,2,4,4,1,3,4,2,2,3,5,2,3,3,2,2,3,3,Monthly
+11/15/2026 03:03:34,Club leader,Business Administration,3rd,ذكر,2,10,WhatsApp,16,3,71,3,,1,3,1,1,4,4,4,3,4,4,1,4,5,5,5,5,10,Daily
+11/08/2026 17:59:51,Student (not in a club),Engineering & Architecture,1st,FEMALE,0,0,Outlook email,2,0,22,1,,2,4,2,4,3,3,4,2,3,5,3,4,2,3,3,2,5,Monthly
+11/16/2026 17:00:02,Club member,Engineering & Architecture,3rd,Female ,1,0,WhatsApp,5,2,22,2,,2,5,1,4,4,3,3,3,3,4,4,2,3,5,3,3,6,Weekly
+11/14/2026 06:07:10,Club member,Law,1st,Male,3 or more,approx 8,WhatsApp,5,5,16min,1,,3,2,0,4,4,3,2,2,4,3,4,3,3,3,3,3,5,Weekly
+11/13/2026 21:13:55,Student (not in a club),Business Administration,2nd,أنثى,0,2,WhatsApp,0 emails,0,4,1,,2,4,3,4,2,2,5,4,2,4,4,4,2,4,2,2,3,Weekly
+11/07/2026 20:02:15,Club member,Engineering & Architecture,5th or above,أنثى,1,3,WhatsApp,4,1,16,1,,3,4,0,2,1,4,3,5,3,3,4,4,4,3,3,3,7,Monthly
+11/16/2026 02:40:53,Staff,Business Administration,Not a student,Male,1,3,Friends (word of mouth),9,-,32 to 34,1+,,2,2,1,4,3,4,3,1,3,4,5,3,3,4,3,4,10,Weekly
+11/18/2026 10:04:40,Club member,Business Administration,2nd,MALE,1,3,Outlook email,Eight,0 to 1,,1,,3,5,1,1,4,3,4,3,3,3,3,1,3,3,3,3,8,Monthly
+11/18/2026 01:05:18,Club member,Law,2nd,أنثى,1,2,WhatsApp,2+,2,2500,1,,2,3,2,3,3,3,3,3,3,3,4,5,3,5,2,3,6,Monthly
+11/10/2026 15:56:55,Student (not in a club),COBA,4th,,0,1,WhatsApp,4,1,35,2,,2,4,1,4,2,4,3,4,3,5,3,4,3,4,4,2,3,Rarely
+11/06/2026 12:04:36,Student (not in a club),Law college,1st,ذكر,0,1,LMS,4,one,26,0,,1,5,3,3,1,1,3,5,3,5,4,3,4,4,3,2,5,Rarely
+11/09/2026 23:58:01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+11/01/2026 23:14:19,Club member,Engineering & Architecture,3rd,Male,3 or more,8,WhatsApp,19,4,62,2,,3,3,0,2,4,2,2,3,3,5,4,4,4,5,3,4,7,Weekly
+11/09/2026 00:40:38,Club leader,busniess,4th,M,1,8,Outlook email,9,4,50 minutes,2,~15,1,3,2,2,4,4,4,1,4,3,2,4,3,4,5,5,10,Daily
+11/13/2026 00:34:47,Club member,Business Administration,4th,FEMALE,2,8,Educate,9 to 11,4,41-43,1,,3,3,0,1,5,3,3,2,5,4,2,3,4,5,2,4,6,Daily
+11/20/2026 00:50:34,Club member,Bussiness admin,4th,female,1,four,Instagram / X,8,2,27,1,,1,2,4,3,4,2,3,2,3,5,3,5,4,4,2,3,6,Monthly
+11/17/2026 23:26:57,Club member,COBA,5th or above,Male,2,5,WhatsApp,7,6,43,0,3,1,4,3,4,3,1,2,3,5,5,5,3,5,3,1,3,5,Monthly
+11/08/2026 06:07:33,Club member,Law,2nd,Female,2,150,Outlook email,10,around 3,50,n/a,,2,3,0,4,3,3,3,5,1,3,4,3,3,4,2,4,7,Weekly
+11/18/2026 17:54:30,Club leader,Law,5th or above,Female,1,4,Outlook email,18,5,70,3,لا يوجد,0,3,2,0,4,3,2,4,2,4,3,5,4,4,4,5,8,Daily
+11/07/2026 00:52:38,Student (not in a club),engineering and architecture,3rd,Male,0,0,Instagram / X,4,1,8,2,no,2,3,2,2,2,4,5,3,1,3,4,2,4,3,3,3,6,Weekly
+11/04/2026 14:50:45,Club member,engineering and architecture,2nd,f,2,6,LMS,7,1,30,0 ,,1,5,2,4,2,3,3,2,3,4,5,3,4,4,3,3,6,Weekly
+11/18/2026 23:38:56,Faculty advisor,Business Administration,Not a student,Male ,1,6,WhatsApp,15,0,54min,2,1 month,2,4,1,1,4,3,3,4,2,5,3,2,3,5,5,3,7,
+11/16/2026 18:57:06,Student (not in a club),Engineering & Architecture,3rd, Male,0,1,LMS,2,0,18,0,,2,4,3,1,2,2,3,2,2,3,5,3,3,4,3,2,4,Monthly
+13/11/2026 17:51:37,Club member,Engineering & Architecture,2nd,MALE,1,1,Outlook email,6,1,10,0,,2,3,0,4,3,1,2,3,3,5,4,3,4,4,2,2,4,Monthly
+11/19/2026 05:02:13,Student (not in a club),Law,3rd,Male ,0,0,WhatsApp,250,0,1440,0,,2,3,3,3,3,3,5,4,4,3,5,3,3,3,3,3,7,Monthly
+11/05/2026 18:27:39,Club member,Law,2nd,Male,1,5.0,WhatsApp,3,2,34,0,,1,4,0,3,3,2,2,4,3,4,3,3,3,3,2,2,5,Monthly
+11/06/2026 10:48:48,Club leader,Law,3rd,Female ,2,7,WhatsApp,17,3,47,2,7 to 9,2,2,1,0,3,4,4,2,4,4,3,3,5,5,5,5,9,Daily
+11/10/2026 06:02:57,Student (not in a club),BUSINESS ADMIN,3rd, Male,0,0,Instagram / X,2,2,4,2+,,2,4,4,2,4,3,4,4,4,5,3,3,4,4,2,3,5,Weekly
+11/14/2026 04:58:01,Club member,Engineering & Architecture,2nd,Female,2,6,Outlook email,8,6,52,0,,3,2,3,2,4,2,4,4,4,4,4,4,3,5,2,3,5,Monthly
+11/17/2026 08:34:03,Student (not in a club),Engineering & Architecture,1st,أنثى,0,0,WhatsApp,2,0,25,0,,1,5,2,2,2,2,4,4,2,5,3,3,3,3,2,2,6,Weekly
+11/10/2026 21:49:05,Club member,Business Administration,5th or above,Female,1,1,LMS,7,1,17,0,,2,4,3,2,2,2,4,2,3,4,5,4,4,4,3,3,6,Monthly
+11/18/2026 03:33:54,Club member,Business Administration,1st,Male,3 or more,7,Friends (word of mouth), 8,4,35,2,,1,3,3,2,3,3,2,2,3,4,4,4,5,4,3,3,8,Weekly
+11/07/2026 06:24:09,Student (not in a club),Business Administration,2nd,Female,0,0,Educate,1,0,an hour,1,,1,3,1,4,1,3,4,4,2,4,5,5,4,3,2,2,4,Monthly
+11/15/2026 03:01:57,Club leader,Engineering & Architecture,3rd,Male,2,5,Outlook email,21,5,73+,2,about 17,1,1,3,0,5,3,3,3,4,5,4,4,4,4,4,4,,Weekly
+11/06/2026 00:03:33,Club member,engineering and architecture,3rd,Male,2,3,WhatsApp,7,4+,23,2,,2,3,2,2,2,3,4,3,3,4,4,3,2,5,3,3,7,Monthly
+11/20/2026 03:07:47,Club member,Engineering & Architecture,3rd,Female,1,4,Friends (word of mouth),6,3,37,0,,2,2,2,4,3,2,2,3,3,4,3,3,4,2,2,4,8,Weekly
+11/15/2026 21:04:54,Faculty advisor,Business Administration,Not a student,Male,1,,Outlook email,6,1,13,0,14.0,2,3,2,4,3,2,5,2,3,4,3,4,4,3,3,2,2,Monthly
+10/11/2026 00:17:37,Student (not in a club),Business Administration,4th,Female,0,1,Instagram / X,4 ,0,37,0,,2,5,0,3,2,2,5,2,1,4,2,2,3,3,2,2,4,Rarely
+11/09/2026 18:36:59,Club member,Engineering & Architecture,3rd,Female,1,1,WhatsApp,4,2,14,2,,2,4,1,1,1,4,3,2,2,5,4,3,5,4,1,3,7,Monthly
+11/05/2026 10:38:07,Club leader,Engineering & Architecture,4th,,1,2,WhatsApp,16-18,4,75,0 to 2,two,3,2,2,2,5,2,3,4,5,4,4,4,3,5,5,5,7,Daily
+11/09/2026 16:51:11,Staff,Business Administration,Not a student,أنثى,1,5,WhatsApp,Five,4,29,0,,2,2,1,2,3,2,3,4,3,5,5,4,4,5,1,3,5,Weekly
+11/11/2026 20:15:56,Faculty advisor,Eng.,Not a student,MALE,1,3,LMS,14,1gro,45,0,11+,2,3,1,0,4,2,3,1,3,4,4,4,5,5,5,4,10,Daily
+11/06/2026 13:31:45,Club leader,Business Administration,5th or above,Male,1,~11,LMS,13 emails,3,48,2,13.0,2,4,3,3,4,3,2,3,4,3,4,5,3,5,3,4,7,Weekly
+11/03/2026 20:59:13,Student (not in a club),Business Administration,2nd,Female,0,0,Outlook email,2,0,22,0+,,2,4,1,3,1,3,4,2,3,3,4,3,2,4,3,2,5,Monthly
+11/12/2026 22:39:32,Club member,Business Administration,1st,Male,2,6,WhatsApp,12,2 to 4,34 to 36,0,,2,2,1,1,4,3,3,2,4,3,3,4,3,4,4,4,9,Daily
+11/18/2026 19:04:47,Club member,Engineering & Architecture,1st,Male,1,2,WhatsApp,6,1,29,2,,2,3,2,2,2,3,4,2,3,4,5,2,5,4,2,3,8,Weekly
+10/31/2026 09:15:30,Student (not in a club),asdf,3rd,test,0,around 0,WhatsApp,1,1,15,1,,2,4,2,3,3,2,4,3,3,3,5,3,3,4,3,3,6,Weekly
+11/02/2026 10:27:17,Student (not in a club),Business Administration,3rd,Female,0,around 0,WhatsApp,0,1,15,1,,2,4,2,3,3,2,4,3,3,3,5,3,3,4,3,3,6,Weekly
+11/15/2026 04:12:01,Club member,Business Administration,4th,Female ,2,2,WhatsApp,9,3,28,0,,0,3,3,2,5,2,3,4,4,4,4,3,5,4,3,4,7,Daily
+11/13/2026 00:11:56,Student (not in a club),Law,5th or above, Male,0,0,Outlook email,3,1,15,1,,3,3,3,3,3,3,3,3,3,4,3,,2,3,1,3,5,Weekly
+11/07/2026 11:19:06,Club leader,Law,4th,male,2,4,WhatsApp,15,Four,34,2,8+,3,1,2,0,3,3,3,3,4,5,4,5,4,4,5,5,9,Daily
+11/19/2026 15:11:48,Club leader,Law,4th,male,1,,Outlook email,13,4,,3+,,1,3,1,1,3,5,1,4,4,5,4,3,5,4,4,5,10,Daily
+2026-11-11 20:05,Student (not in a club),Law,2nd,Female,0,Zero,Instagram / X,2,2,5,1,,3,4,2,2,2,2,4,4,3,4,4,2,4,4,1,3,6,Monthly
+11/04/2026 12:32:53,Student (not in a club),Law,2nd,F,0,0,WhatsApp,1,2,11,1,,2,3,1,4,2,1,4,2,3,5,4,4,2,4,2,2,5,Monthly
+11/17/2026 10:18:15,Club member,Law,4th,Male,2,3,WhatsApp,approx 6,لا يوجد,57,0,,2,2,2,2,4,1,4,2,4,4,3,3,4,3,3,3,6,Monthly
+11/19/2026 23:44:08,Club member,Engineering & Architecture,4th,Female,1,1,WhatsApp,5,2,15,1,,2,3,2,3,5,3,2,3,3,5,5,1,4,4,3,3,5,Weekly
+11/19/2026 06:05:24,Club member,Business Administration,3rd,Female,3 or more,6,Outlook email,16,8,79,1,,2,1,1,1,5,3,3,2,4,4,3,2,4,4,3,3,5,Daily
+11/07/2026 16:06:09,Club member,Law,4th,أنثى,2,5 events,Friends (word of mouth),4,2,33,1,,2,5,3,2,4,1,3,3,4,4,4,4,5,3,3,3,5,Monthly
+11/03/2026 02:00:52,Club member,Engineering & Architecture,2nd,M,3 or more,3,Instagram / X,12,6,62 to 64,0,,2,4,1,1,5,4,3,5,3,5,3,3,3,4,2,3,6,Weekly
+11/08/2026 16:26:21,Club member,Engineering & Architecture,4th,f,1,3,Outlook email,10,2,52,around 1,,1,4,1,2,3,3,2,3,4,3,3,3,3,5,3,4,8,Weekly
+11/02/2026 04:14:32,Club member,Engineering & Architecture,4th,Male,3 or more,6,Friends (word of mouth),10+,5,39,around 0,,3,3,1,2,4,3,3,4,3,3,3,5,4,4,3,4,7,Weekly
+11/08/2026 05:00:32,Club leader,Law,4th, Male,1,9,WhatsApp,10,2,38,0,,1,4,4,2,3,2,2,4,5,4,3,4,4,5,4,2,5,Monthly
+11/08/2026 20:32:14,Student (not in a club),BUSINESS ADMIN,3rd,ذكر,0,1,Instagram / X,?,1+,15,0,,3,3,0,4,2,1,3,4,3,4,4,3,3,3,3,2,4,Daily
+11/10/2026 07:47:45,Club member,busniess,3rd,F,2,4,,8 to 10,3,31,3,,4,4,3,2,4,2,3,4,3,4,5,3,4,4,3,4,10,Daily
+11/05/2026 08:08:04,Student (not in a club),Law,2nd,MALE,0,1,Instagram / X,0 to 2,One,,Zero,,3,4,2,3,2,3,4,4,4,3,4,4,2,4,2,2,3,Weekly
+11/02/2026 03:10:46,Club member,Engineering & Architecture,1st,Male,2,6,WhatsApp,10,5,45,0,,2,2,1,2,4,1,4,5,4,3,4,3,4,5,3,4,5,Weekly
+09/11/2026 16:12:02,Faculty advisor,Business Administration,Not a student,Female,2,6,Friends (word of mouth),9,7,56,2,11-13,2,2,3,3,4,3,3,2,3,4,4,2,5,5,5,4,8,Weekly
+11/07/2026 00:40:10,Club leader,Business Administration,3rd,Female,1,7,Friends (word of mouth),8,3,32,1,7.0,1,1,3,3,4,3,1,3,4,5,2,4,4,5,4,4,8,Weekly
+2026-11-05 19:20,Club member,Business Adminstration,1st,Female,2,0,WhatsApp,2,5,,1 events,,3,3,4,4,3,1,4,3,1,4,3,4,2,2,2,1,2,Monthly
+11/11/2026 06:11:46,Student (not in a club),Engineering & Architecture,4th,prefer not to say,0,0,Outlook email,2,0,12,1,,2,4,4,4,4,1,3,2,2,4,4,2,3,4,3,2,3,Monthly
+11/16/2026 01:36:59,Student (not in a club),Law,3rd,f,0,0,Friends (word of mouth),2-4,1,2,0,,2,3,4,3,3,1,3,4,3,3,1,4,3,3,2,2,3,Rarely
+11/04/2026 10:12:44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+11/05/2026 11:05:56,Club member,Business Administration,2nd,F,1,3,WhatsApp,8,3,45,1,,3,4,2,2,3,2,3,5,3,4,3,4,3,4,3,4,9,Monthly
+15/11/2026 09:11:34,Club member,Engineering & Architecture,2nd,FEMALE,1,4,WhatsApp,6,0,40,0,,3,4,2,1,2,1,3,4,5,5,4,,3,4,3,3,3,Weekly
+2026-11-13 11:19,Club member,Engineering & Architecture,1st,Female,1,3 events,WhatsApp,5,6,30,0,,0,3,1,0,4,2,4,3,4,5,4,5,3,2,1,4,7,Weekly
+11/15/2026 11:40:22,Faculty advisor,Engineering & Architecture,Not a student,Male,1,1,Outlook email,400,2,around 15,0,8.0,3,3,2,2,3,3,3,2,1,5,4,4,3,3,4,2,2,Weekly
+11/09/2026 19:24:47,Student (not in a club),Business Administration,5th or above,Male,0,1,Instagram / X,1,2,24,0,,2,2,1,3,3,2,4,3,4,5,3,2,2,4,2,2,6,Weekly
+11/18/2026 00:31:23,Club member,laww,3rd,Female,1,3,WhatsApp,2,1,27,1,,0,4,1,2,2,1,3,4,4,5,4,3,5,4,2,3,6,Weekly
+11/16/2026 14:47:21,Club member,Eng.,4th,MALE,1,5,Outlook email,10,1,18,0,,,2,0,2,3,1,4,4,3,5,3,4,5,5,2,3,4,Weekly
+14/11/2026 18:55:01,Club member,Engineering & Architecture,3rd,M,1,4,WhatsApp,4,4,36,1,,0,4,2,2,3,3,4,3,2,4,4,4,4,4,1,4,7,Monthly
+11/12/2026 19:54:49,Student (not in a club),Business Administration,3rd,male,0,0,WhatsApp,4 emails,0,24 ,2,,2,2,0,3,2,3,3,5,3,3,4,3,2,5,3,4,8,Weekly
+11/09/2026 07:05:01,Club member,Engineering & Architecture,4th,Female ,2,3,Friends (word of mouth),7-9,4,63,1,,0,2,1,3,4,2,2,5,5,5,4,3,4,3,2,4,9,Weekly
+11/15/2026 22:53:09,Student (not in a club),Engineering & Architecture,2nd,M,0,Zero,WhatsApp,3,0,~20,Zero,,2,3,3,1,1,1,2,2,4,5,3,4,4,4,3,2,4,Monthly
+11/15/2026 08:18:32,Staff,Business Administration,Not a student,Male,1,2,WhatsApp,5,0,~0,0,,3,4,1,3,2,4,3,2,3,4,4,3,4,5,2,3,8,Monthly
+11/11/2026 23:36:17,Club leader,Business Administration,3rd,Male,2,11,WhatsApp,11,3,46,approx 4,,1,2,1,3,4,3,3,2,4,3,3,3,3,4,4,5,8,Daily
+11/19/2026 09:16:59,Club leader,Business Administration,4th,Male ,1,7,Instagram / X,12,9,81,1,12.0,2,2,1,3,5,2,3,2,4,4,4,5,3,5,4,4,7,Daily
+11/08/2026 03:12:40,Club member,Law,4th,,1,3.0,WhatsApp,9,not sure,35,1,,2,4,2,2,3,3,2,4,2,4,4,3,4,4,3,2,7,Monthly
+11/08/2026 20:29:47,Club member,Business Administration,5th or above,Female,2,6,WhatsApp,8,4,21-23,3,,1,2,3,3,4,3,2,1,4,4,4,3,2,4,1,4,7,Weekly
+11/02/2026 18:57:08,Student (not in a club),Business Adminstration,2nd,M,0,1,WhatsApp,1,2,26,2,,3,3,1,3,2,4,5,4,3,4,3,2,4,3,2,3,5,Monthly
+11/07/2026 21:35:09,Club member,Business Administration,4th,Male,1,3,WhatsApp,about 6,0,16,~0,,3,5,2,3,3,2,3,2,3,4,3,4,3,4,3,2,5,Weekly
+11/06/2026 02:45:51,Student (not in a club),Engineering & Architecture,4th,M,0, 0,Outlook email,5,1,36 minutes/week,0,,3,2,3,4,2,1,4,3,3,5,5,2,3,4,3,2,5,Weekly
+11/07/2026 08:00:10,Club leader,Engineering & Architecture,5th or above,Female ,1,5,LMS,10,five,62min,2,5.0,4,3,1,3,3,3,4,2,4,3,4,4,4,5,5,3,7,Weekly
+11/05/2026 12:19:49,Club member,Business Adminstration,3rd,Male,2,around 4,Instagram / X,11,5,70,1,,4,3,1,2,5,3,2,1,3,4,4,4,4,5,3,3,4,Monthly
+11/06/2026 21:08:31,Club member,Business Administration,2nd,M,1,8.0,WhatsApp,1 to 3,1,24,1,,2,2,2,3,2,2,2,1,4,5,4,3,4,3,5,2,4,Monthly
+11/03/2026 13:57:53,Club member,Business Administration,4th,Female,2,6,WhatsApp,10,4,56,2,,3,3,4,2,5,3,5,2,3,5,4,2,4,3,4,4,5,Daily
+11/02/2026 15:16:58,Club member,Business Administration,3rd,ذكر,3 or more,3 events,Outlook email,12,4,55 to 57,2,,1,3,3,1,3,3,1,3,3,5,3,5,4,4,3,3,5,Monthly
+2026-11-16 12:35,Club member,Law,3rd,Female,3 or more,11,Outlook email,13,3,about 53,0,0,0,2,3,1,4,3,2,4,5,4,3,1,3,4,4,4,7,Weekly
+11/15/2026 13:23:49,Club member,Business Administration,4th,f,2,4,Friends (word of mouth),4,1,53,0,,2,3,1,3,4,3,3,2,3,4,2,3,3,3,3,3,6,Weekly
+11/14/2026 02:06:12,Club member,Engineering & Architecture,2nd,Male,1,3,LMS,7,1,35,0,,1,3,1,3,2,2,3,3,3,5,3,5,3,4,2,3,5,Weekly
+11/11/2026 15:41:06,Student (not in a club),Engineering & Architecture,2nd,Female ,2,0,Friends (word of mouth),1,2,23min,1,,2,3,3,3,2,3,4,3,3,4,4,5,3,4,2,3,5,Weekly
+11/17/2026 19:18:31,Student (not in a club),Law,1st,Female,0,0+,Instagram / X,3 emails/week,0,11,0,3,2,2,2,3,1,1,2,4,4,4,3,2,4,5,2,1,1,Monthly
+11/08/2026 06:58:42,Club member,Business Administration,5th or above,Male,1,1+,Friends (word of mouth),2+,0,around 6,0,,3,2,0,2,1,1,2,3,2,4,3,4,3,3,2,3,6,Monthly
+11/07/2026 19:27:38,Club member,Business Administration,2nd,Female,2,four,WhatsApp,6,3+,56,1,,2,2,2,1,4,2,4,2,3,5,5,3,3,4,3,3,8,Monthly
+11/03/2026 06:11:52,Club leader,Engineering & Architecture,3rd,Female ,2,5,Educate,ten,around 2,29,3,20.0,1,3,2,3,2,4,3,1,5,5,4,2,3,4,4,5,9,Daily
+14/11/2026 11:21:00,Student (not in a club), Engineering ,2nd,Male,0,1.0,Instagram / X,approx 1,0,15,0,,1,4,0,3,3,1,3,4,3,4,3,4,4,4,3,2,5,Rarely
+03/11/2026 06:13:16,Staff,Law,Not a student,Female,1,4,Outlook email,6,,39,0,,2,2,1,1,3,2,3,3,5,4,4,4,3,4,4,3,4,Weekly
+11/11/2026 04:32:46,Club member,Business Administration,5th or above,Male,2,2-4,WhatsApp,9 to 11,,33,2,,3,4,3,2,3,3,4,4,3,5,5,1,4,4,4,3,7,Monthly
+18/11/2026 05:19:32,Club member,eng & arch,4th,m,3 or more,9,Outlook email,12,three,44,,,3,3,2,2,5,3,2,5,5,4,3,4,5,3,3,4,5,Weekly
+2026-11-11 07:01,Club leader,busniess,3rd,Male,1,6,Outlook email,14,3 to 5,60,Zero,6.0,2,3,2,3,3,3,2,3,3,5,3,3,3,4,4,4,6,Weekly
+18/11/2026 03:20:53,Club member,Business Administration,3rd,M,1,0,Friends (word of mouth),3,1,8,4,,3,3,1,3,1,4,4,5,5,5,4,5,4,5,3,4,7,Daily
+11/01/2026 14:36:57,Club member,Engineering & Architecture,3rd,Male ,2,3,WhatsApp,13,5,53,0,,2,2,1,3,3,2,4,4,1,4,4,4,4,5,1,3,4,Weekly
+2026-11-07 15:46,Club leader,Business Administration,4th,Male,3 or more,approx 8,WhatsApp,14 to 16,9,,2,24.0,3,1,3,0,4,3,2,4,5,4,3,4,4,4,4,5,10,Weekly
+11/18/2026 18:20:36,Club member,Engineering & Architecture,5th or above,Female,1,1,WhatsApp,3+,3,,0,,1,3,1,5,5,2,3,4,3,3,4,4,5,4,3,4,8,Monthly
+11/04/2026 09:10:14,Club member,Business Administration,2nd,Male,3 or more,6,WhatsApp,9,5,41,1,,2,4,2,2,5,3,5,4,4,4,4,3,5,4,3,3,5,Rarely
+11/20/2026 01:47:46,Student (not in a club),Law,1st,f,0,0,WhatsApp,3,0,about 5,2,,1,4,0,2,2,3,3,3,3,5,3,3,3,5,1,3,6,Weekly
+15/11/2026 01:08:30,Student (not in a club),ENG,3rd,Female,0,0,LMS,3,0-2,31,75,,4,3,3,3,2,3,3,2,3,4,4,4,4,5,2,2,4,Monthly
+11/15/2026 10:33:20,Student (not in a club),Law,5th or above,Female,0,,Instagram / X,0,0,11,1,,1,3,1,2,2,3,3,3,2,5,4,4,4,3,1,3,7,Monthly
+11/07/2026 09:39:47,Club member,Engineering & Architecture,5th or above,Male,2,10,Outlook email,5,2,29,1,,1,3,3,3,2,1,2,4,4,3,4,3,3,5,3,3,6,Weekly
+11/19/2026 13:57:38,Student (not in a club),Business Administration,2nd,f,0,0,Outlook email,0,0,23,0,,2,3,1,3,2,3,4,2,2,4,3,2,3,4,3,3,7,Weekly
+11/12/2026 16:52:47,Student (not in a club),Business Administration,4th,Male,0,0,WhatsApp,2,1,17+,1,,2,4,1,3,2,1,5,3,3,4,3,3,5,4,2,2,3,Monthly
+11/14/2026 13:02:58,Student (not in a club),Engineering & Architecture,2nd,FEMALE,0,1,Educate,0,0,18,0,,1,3,1,3,2,2,5,4,4,4,2,4,5,3,3,3,6,Monthly
+11/15/2026 04:13:52,Student (not in a club),Business Administration ,4th,,0,88,Outlook email,2,approx 0,11,0-2,,2,3,1,3,2,1,4,3,3,4,5,2,4,4,3,2,4,Monthly
+11/03/2026 10:47:31,Club leader,Engineering & Architecture,3rd,M,2,6,Friends (word of mouth),17,8, 91,1,6 ,3,2,1,3,5,2,3,2,5,4,3,4,5,4,3,5,9,Daily
+11/11/2026 15:48:39,Student (not in a club),Business Administration,1st,MALE,0,0 ,Friends (word of mouth),2,0,1,0,,2,3,1,3,3,2,3,4,3,4,3,2,4,4,3,3,5,Weekly
+11/11/2026 21:01:39,Club member,Business Administration,4th,ذكر,3 or more,nine,Friends (word of mouth),approx 10,6,30min,1,,2,3,2,1,5,2,2,2,5,4,3,3,5,5,3,4,8,Weekly
+11/11/2026 09:50:20,Club leader,Engineering & Architecture,3rd,Male,1,6+,Outlook email,16+,6,73,3,6day,3,1,1,0,5,3,4,3,2,4,4,3,4,4,4,5,9,Daily
+11/19/2026 19:33:59,Student (not in a club),Business Administration,4th, Male,0,0,Friends (word of mouth),2,0,19,0,,3,3,0,2,3,1,4,4,3,4,3,3,5,4,3,3,5,Weekly
+11/10/2026 04:42:01,Student (not in a club),law ,4th,Male,0,,Instagram / X,2,1,27,2,,2,2,1,4,4,3,4,5,3,5,4,4,3,5,3,4,9,Daily
+2026-11-11 07:01,Club leader,busniess,3rd,Male,1,6,Outlook email,14,3 to 5,60,Zero,6.0,2,3,2,3,3,3,2,3,3,5,3,3,3,4,4,4,6,Weekly
+11/14/2026 01:57:48,Student (not in a club),Business Administration,1st,m,0,2,Outlook email,4,0,18,0,,2,4,2,3,3,2,3,2,1,4,4,3,2,4,2,2,4,Rarely
+11/06/2026 08:59:16,Club leader,Law college,4th,Female,2,7,LMS,15,around 6,35,3,9.0,2,3,1,3,4,3,3,4,4,4,3,4,5,4,4,5,9,Daily
+11/14/2026 16:13:59,Club member,engineering and architecture,5th or above,male,2,2,Instagram / X,8,6,39,2,,0,3,,4,5,2,3,3,4,5,4,3,5,2,3,4,6,Daily
+11/15/2026 12:09:59,Club member,Engineering & Architecture,5th or above,Female ,2,4,Outlook email,8 emails/week,,,Zero,,1,2,2,3,4,1,2,4,2,5,3,4,4,4,3,3,6,Weekly
+11/02/2026 15:17:40,Club member,Business Administration,2nd,Female,1,4,WhatsApp,9,4,36,none,,2,3,1,2,4,3,3,3,2,4,2,5,4,2,2,3,5,Daily
+11/12/2026 09:48:52,Faculty advisor,Law,Not a student,FEMALE,1,1,Instagram / X,8,2,46,0+,13.0,2,3,1,1,3,2,4,3,3,4,3,4,3,3,5,3,6,Monthly
+11/08/2026 23:08:57,Club leader,Business Administration,3rd,Male,3 or more,four,Outlook email,27,10,117,1,8+,1,1,2,0,5,2,2,4,4,4,2,4,3,5,5,5,9,Daily
+11/17/2026 06:46:17,Student (not in a club),Computer Science,5th or above,male,0,zero,WhatsApp,3,zero,36,0,0,4,4,3,3,3,2,3,5,3,3,4,,2,3,1,2,,Rarely
+11/19/2026 02:45:06,Student (not in a club),Engineering & Architecture,4th,m,0,1,Instagram / X,2,-1,zero,0,,3,5,,2,3,2,5,3,3,3,5,2,3,4,2,3,9,Weekly
+11/19/2026 01:07:58,Staff,Engineering & Architecture,Not a student,Male ,1,4,Instagram / X,3,0,6 minutes/week,1,,1,3,1,4,2,3,3,2,4,3,3,3,2,4,3,2,4,Rarely
+11/16/2026 16:51:02,Club leader,Business Administration,5th or above,male,2,7,WhatsApp,12,8,55,0,8.0,2,1,2,3,4,2,2,3,4,5,4,2,5,3,4,4,9,Weekly
+11/08/2026 10:21:28,Faculty advisor,Law,Not a student,m,1,5,WhatsApp,6,1,35,1+,5.0,2,3,1,5,2,3,3,2,4,4,5,4,3,4,4,3,5,Daily
+19/11/2026 10:31:25,Student (not in a club),Engineering & Architecture,2nd,Male,0,3,Educate,0,0,0 to 1,1,,2,3,3,4,2,2,2,3,3,5,4,3,2,3,2,1,1,Rarely
+11/15/2026 03:12:50,Club member,Engineering & Architecture,2nd,Male,1,4,WhatsApp,7,0,33,0,,1,3,3,2,4,1,4,3,3,5,3,3,3,2,2,3,7,Weekly
+11/05/2026 18:57:21,Student (not in a club),Business Administration,3rd,Female,0,2,Instagram / X,3,0,half an hour,0eve,,0,4,3,5,3,2,3,4,3,5,5,1,4,3,2,2,4,Monthly
+11/17/2026 23:05:20,Club leader,Business Administration,3rd,أنثى,2,10,Outlook email,16 emails/week,5,56 to 58,0,9.0,1,2,2,1,5,3,3,3,4,4,4,2,5,4,5,5,10,Daily
+2026-11-07 14:39,Club member,Business Administration,3rd,Female,2,8,WhatsApp,11,3,69,,,2,3,1,1,5,3,3,2,3,4,4,4,4,5,3,3,6,Monthly
+11/07/2026 06:29:58,Student (not in a club),Business Administration,4th,male,0,2,Instagram / X,2,0,31,0,,1,4,3,2,3,1,4,3,3,4,3,2,4,3,2,3,7,Monthly
+11/05/2026 02:24:22,Club member,Engineering & Architecture,5th or above,Female,2,8,WhatsApp,8,4,49,0-2,-,2,4,1,2,2,1,4,3,4,4,3,3,3,4,3,4,6,Daily
+11/04/2026 09:24:14,Club leader,Engineering & Architecture,3rd,Female,1,6,WhatsApp,14,6,56 minutes,5,6.0,2,2,2,1,5,5,3,2,2,4,4,3,3,4,4,5,10,Daily
+11/13/2026 14:21:27,Club member,Business Administration,3rd,ذكر,2,5,Educate,13,3,28,1,,2,4,1,2,3,3,3,4,3,3,4,3,4,4,2,3,6,Weekly
+11/03/2026 17:08:21,Faculty advisor,Business Administration,Not a student,Male,2,4,Instagram / X,15,1,61,2,24.0,2,3,2,0,4,2,3,3,3,4,4,4,4,5,5,4,6,Daily
+11/15/2026 18:05:52,Faculty advisor,Business Administration,Not a student,Female,1,0,LMS,12,3,51,around 3,13.0,0,5,3,1,3,4,2,4,2,5,3,4,4,4,3,4,5,Weekly
+11/16/2026 01:24:33,Club member,Engineering & Architecture,3rd,Male,1,3,WhatsApp,2,2,29,0,,1,4,1,4,3,2,3,4,3,4,3,3,3,3,2,3,7,Weekly
+11/06/2026 10:57:49,Club member,Engineering & Architecture,3rd,FEMALE,2,1,Friends (word of mouth),7,3,47,3,3,0,4,2,2,3,3,2,3,3,5,4,3,4,4,3,4,8,Weekly
+2026-11-09 19:03,Club member,Engineering & Architecture,4th,Female,2,5,WhatsApp,4,2,31,1,,2,3,4,4,3,1,4,1,1,4,3,2,5,3,3,2,3,Monthly
+11/15/2026 11:07:21,Club member,Business Administration,1st,male,2,7,WhatsApp,12,2,35-37,0,,0,4,1,2,3,3,2,2,4,4,4,4,3,3,3,4,9,Daily
+11/08/2026 01:01:14,Club leader,Business Administration,5th or above,Female,2,8,Outlook email,17,4,51,idk,19.0,3,2,2,1,5,2,4,2,3,4,4,3,4,5,4,3,7,Monthly
+11/06/2026 16:31:12,Student (not in a club),Engineering & Architecture,5th or above,Female,2,1,LMS,3,2,20 ,0,,1,0,3,2,3,2,4,3,1,4,4,4,2,3,2,3,6,Weekly
+11/08/2026 16:37:37,Club member,Business Administration,5th or above,Male,1,3,Outlook email,9,1,22,0,,2,3,1,1,2,3,2,2,4,3,4,3,4,5,1,4,10,Weekly
+11/20/2026 05:33:28,Student (not in a club),Business Administration,4th,female,0,1,WhatsApp,Three,0,around 16,2,,1,4,4,3,1,4,3,5,2,5,3,3,3,5,1,3,5,Weekly
+11/03/2026 16:04:24,Club member,Engineering & Architecture,1st,Female,1,1,LMS,3,3,27 to 29,0,,5,2,2,2,3,3,2,2,2,5,4,3,3,5,3,3,3,Monthly
+11/11/2026 21:14:57,Staff,Business Administration,2nd,F,1,2,Outlook email,4,2,46,0,,3,2,3,3,3,1,3,3,2,5,4,3,3,4,1,3,6,Weekly
+11/04/2026 02:22:27,Club member,Law,1st,Female,1,3,Outlook email,4,4,34,0,,2,3,2,2,3,2,3,2,3,4,5,4,4,4,1,2,2,Monthly
+12/11/2026 00:21:41,Club member,Business Administration,2nd,Female,3 or more,11,Friends (word of mouth),6,3,32 minutes/week,0,,4,4,1,2,2,2,3,3,5,4,5,3,5,3,2,3,5,Weekly
+11/18/2026 03:20:19,Club leader,Engineering & Architecture,4th,Male,3 or more,14,Instagram / X,22,8,84,4 events,15.0,4,2,,0,5,5,2,2,5,5,3,4,4,5,3,5,8,Weekly
+11/09/2026 12:07:10,Staff,Business Administration,Not a student,Female,1,2,Instagram / X,9,2+,33,1,,2,2,0,3,3,1,3,5,2,5,4,3,3,4,2,3,6,Weekly
+11/10/2026 15:20:03,Club member,LAW,3rd,m,1,2,LMS,1,3,13 to 15,0,,2,4,2,3,3,2,3,4,2,4,4,4,2,3,3,2,6,Rarely
+06/11/2026 03:21:15,Club member,Engineering & Architecture,3rd,Female,1,0,WhatsApp,3,3,23,0,,2,4,0,2,3,2,4,2,2,4,4,4,4,3,2,4,5,Weekly
+11/17/2026 16:35:18,Student (not in a club),Engineering & Architecture,3rd,f,0,0,Educate,1,1,0,0,,2,2,2,3,2,1,4,3,3,5,5,3,3,4,3,3,4,Weekly
+11/05/2026 13:20:29,Club leader,Business,5th or above,ذكر,1,7,LMS,about 13,?,56+,0,not sure,,4,2,2,3,3,2,5,3,5,2,4,3,3,5,4,,Daily
+11/13/2026 03:19:40,Club member,engineering and architecture,3rd,FEMALE,1,2,WhatsApp,4,1,32,0,,1,5,1,3,4,1,2,1,3,4,4,4,3,4,2,2,4,Monthly
+11/07/2026 10:13:01,Club leader,Business,5th or above,Female,3 or more,8,WhatsApp,17,6,81,5,11.0,2,2,0,1,5,4,2,2,4,3,5,5,4,5,5,5,10,Daily
+11/12/2026 03:50:59,Club leader,Business Administration,4th,Male ,1,8,Instagram / X,12,5,30,1,,3,3,1,1,5,2,2,5,3,4,4,3,4,4,5,3,3,Weekly
+11/11/2026 18:02:43,Club member,Business Administration,3rd,prefer not to say,1,1,WhatsApp,6,1,33,0,,4,3,1,3,4,3,4,4,3,3,4,3,3,4,2,4,8,Weekly
+11/16/2026 09:24:14,Club member,Bussiness admin,1st,f,1,2,WhatsApp,Six,3,40,2,,2,3,0,1,3,4,3,5,4,5,3,5,4,5,2,5,9,Weekly
+2026-11-05 23:31,Club member,busniess,4th,ذكر,1,0,Outlook email,10,2,48,2,,2,2,0,2,4,1,3,3,3,5,4,4,4,4,1,3,4,Monthly
+11/06/2026 21:08:31,Club member,Business Administration,2nd,M,1,8.0,WhatsApp,1 to 3,1,24,1,,2,2,2,3,2,2,2,1,4,5,4,3,4,3,5,2,4,Monthly
+11/10/2026 20:07:44,Club member, Engineering ,2nd,Male,1,3,,3,1,around 3,1,,3,4,2,2,2,3,4,2,4,5,4,3,3,5,4,2,4,Monthly
+11/10/2026 07:47:45,Club member,busniess,3rd,F,2,4,,8 to 10,3,31,3,,4,4,3,2,4,2,3,4,3,4,5,3,4,4,3,4,10,Daily
+11/04/2026 23:25:11,Club member,COBA,5th or above,F,1,0.0,WhatsApp,7+,3,29,1,,1,2,3,3,4,1,2,3,4,4,3,2,3,4,1,3,5,Monthly
+11/05/2026 06:00:41,Club member,Engineering & Architecture,5th or above,Female,1,2,Outlook email,3,0,14 minutes/week,0,,3,3,2,4,3,1,2,3,3,4,5,3,2,5,2,2,2,Monthly
+11/12/2026 07:36:07,Student (not in a club),Engineering & Architecture,2nd,MALE,0,0,WhatsApp,2,0,9,0,,1,3,3,2,1,1,5,3,3,3,4,4,3,4,1,2,3,Monthly
+11/15/2026 16:46:38,Club member,Business Administration,3rd,f,3 or more,6,Instagram / X,2,5,37,3,,1,2,0,3,3,3,2,3,4,4,2,3,4,3,3,3,6,Monthly
+11/09/2026 12:58:40,Club leader,Business Administration,5th or above,f,3 or more,4 events,LMS,23,6,90,0,,2,0,2,0,5,2,3,4,5,4,5,5,3,5,4,5,8,Daily
+11/06/2026 23:10:22,Student (not in a club),Engineering & Architecture,4th,female,0,1,Outlook email,2,0,5+,0,,1,3,2,4,2,1,3,3,2,4,5,3,5,4,1,4,7,Weekly
+11/07/2026 23:45:32,Student (not in a club),Business Administration,1st,M,0,1,Outlook email,0 to 2,0,5 ,0,,2,3,2,2,3,1,3,3,1,4,4,3,4,2,3,1,4,Rarely
+11/13/2026 11:33:33,Club member,Business Administration,5th or above,Male,2,9,Outlook email,9,4,58,1,,3,1,1,1,4,2,2,5,3,4,3,4,3,4,3,4,6,Weekly
+11/07/2026 05:54:55,Club member,Business Administration,1st,Female ,1,2,WhatsApp,5,1,15,1,,3,2,2,2,2,3,4,2,3,5,4,3,3,4,1,3,7,Weekly
+11/09/2026 21:36:18,Club member,Business Administration,2nd,Male,1,3,Friends (word of mouth),2,3,21,1,,2,4,2,3,2,3,3,2,3,5,5,3,3,4,3,3,6,Monthly
+11/07/2026 20:17:38,Faculty advisor,busniess,Not a student,M,1,3eve,WhatsApp,8-10,about 2,42,0,4.0,2,4,0,3,1,2,3,3,3,4,4,4,4,4,4,3,6,Weekly
+11/03/2026 17:37:15,Faculty advisor,BUSINESS ADMIN,Not a student,Female,2,4,WhatsApp,11,,23,1,around 12,1,5,2,2,3,1,2,3,3,5,3,4,3,5,4,3,8,Monthly
+11/07/2026 14:35:04,Student (not in a club),Business Administration,4th,female,0,1,Instagram / X,3,0,0 to 1,0,,3,3,2,1,1,3,4,2,4,4,4,3,2,3,3,2,4,Weekly
+11/14/2026 12:57:33,Student (not in a club),Engineering & Architecture,1st, Male,0,0,Outlook email,2,0,7,One,,1,4,4,3,2,3,4,2,2,4,4,3,3,3,2,3,5,Weekly
+11/11/2026 03:58:47,Student (not in a club),Law,1st,Male,0,2,WhatsApp,2,0,five,1,,1,4,4,2,2,1,3,3,2,5,4,2,3,5,1,3,8,Weekly
+11/11/2026 09:19:47,Club member,Bussiness admin,5th or above,Female,2,4,Instagram / X,10,4,6000,1,,2,3,3,1,3,3,4,3,4,5,5,4,4,4,2,3,5,Weekly
+11/06/2026 18:53:45,Club leader,Business Administration,3rd,Male,3 or more,12,Instagram / X,18,9,82,4,12.0,2,1,3,0,5,3,2,3,5,5,4,4,3,4,5,5,10,Weekly
+2026-11-05 02:22,Faculty advisor,Law,Not a student,Female,1,1,Friends (word of mouth),11,2,59,2,10+,3,3,0,4,3,3,4,4,2,4,3,2,4,5,5,4,7,Weekly
+11/03/2026 10:55:56,Student (not in a club),laww,4th,female,0,0,WhatsApp,3,1,15,1,,3,4,2,3,3,1,5,3,3,5,3,1,5,3,3,3,6,Monthly
+11/20/2026 02:21:03,Club member,law ,1st,Female,2,6,LMS,11 emails/week,3,45,0,,2,2,2,0,4,3,2,5,3,4,3,3,5,3,2,5,9,Daily
